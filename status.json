@@ -1,26 +1,26 @@
 {
   "brand": "Dividends to Crypto",
   "youtube_url": "https://www.youtube.com/@divtocrypto",
-  "updated": "Dec 2, 2026 7:20 AM CT",
-  "prices_as_of": "Dec 2, 2026 7:20 AM CT",
+  "updated": "Dec 2, 2026 7:23 AM CT",
+  "prices_as_of": "Dec 2, 2026 7:23 AM CT",
   "summary": {
-    "total_invested": 515.12,
-    "gross_buys": 1117.62,
+    "total_invested": 623.53,
+    "gross_buys": 1226.03,
     "sell_proceeds": 602.5,
-    "open_cost_basis": 501.95,
-    "current_value": 437.62,
-    "unrealized_pl": -64.33,
-    "unrealized_pct": -12.82,
+    "open_cost_basis": 610.36,
+    "current_value": 546.12,
+    "unrealized_pl": -64.24,
+    "unrealized_pct": -10.52,
     "realized_pl": -13.17,
     "realized_pct": -2.14,
     "dividends": 0.0,
     "dividends_reinvested": 0.0,
-    "total_pl": -77.5,
-    "total_pct": -15.05,
-    "trade_count": 25
+    "total_pl": -77.41,
+    "total_pct": -12.41,
+    "trade_count": 26
   },
   "public_portfolio": {
-    "total": 591.18,
+    "total": 699.68,
     "components": [
       {
         "key": "robinhood_crypto",
@@ -31,6 +31,11 @@
         "key": "xlre",
         "label": "XLRE",
         "value": 175.96
+      },
+      {
+        "key": "xlv",
+        "label": "XLV",
+        "value": 108.5
       },
       {
         "key": "monthly_dividends",
@@ -51,7 +56,7 @@
       }
     ],
     "note": "Some holdings are kept private and are not included in this total.",
-    "as_of": "Dec 2, 2026 7:20 AM CT"
+    "as_of": "Dec 2, 2026 7:23 AM CT"
   },
   "holdings": [
     {
@@ -82,7 +87,7 @@
       "symbol": "ICP",
       "asset_type": "crypto",
       "quantity": 0.0,
-      "price": 1.9577,
+      "price": 1.95965,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": -0.0,
@@ -165,14 +170,14 @@
     {
       "symbol": "XLV",
       "asset_type": "stock",
-      "quantity": 0.0,
+      "quantity": 0.600127,
       "price": 180.79,
-      "cost_basis": 0.0,
-      "market_value": 0.0,
-      "unrealized_pl": 0.0,
+      "cost_basis": 108.41,
+      "market_value": 108.5,
+      "unrealized_pl": 0.09,
       "realized_pl": -3.17,
       "platform": "Robinhood",
-      "avg_cost": null
+      "avg_cost": 180.64509678784657
     },
     {
       "symbol": "XLY",
@@ -188,6 +193,17 @@
     }
   ],
   "trades": [
+    {
+      "date": "2026-12-01",
+      "platform": "Robinhood",
+      "asset_type": "stock",
+      "symbol": "XLV",
+      "side": "buy",
+      "quantity": 0.600127,
+      "price": 180.645,
+      "total": 108.41,
+      "notes": "Bot trade (ibs), ~2:59 PM CT."
+    },
     {
       "date": "2026-11-30",
       "platform": "Robinhood",
@@ -518,10 +534,10 @@
     "platforms": {
       "robinhood": {
         "platform": "Robinhood",
-        "trade_count": 23,
-        "gross_buys": 1038.12,
+        "trade_count": 24,
+        "gross_buys": 1146.53,
         "sell_proceeds": 525.14,
-        "net_invested": 512.98,
+        "net_invested": 621.39,
         "realized_pl": -11.03
       },
       "coinbase": {
