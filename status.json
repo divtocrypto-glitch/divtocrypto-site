@@ -1,31 +1,31 @@
 {
   "brand": "Dividends to Crypto",
   "youtube_url": "https://www.youtube.com/@divtocrypto",
-  "updated": "Dec 3, 2026 4:46 PM CT",
-  "prices_as_of": "Dec 3, 2026 4:46 PM CT",
+  "updated": "Dec 4, 2026 7:20 AM CT",
+  "prices_as_of": "Dec 4, 2026 7:20 AM CT",
   "summary": {
     "total_invested": 500.64,
     "gross_buys": 1280.24,
     "sell_proceeds": 779.6,
     "open_cost_basis": 487.53,
-    "current_value": 424.76,
-    "unrealized_pl": -62.77,
-    "unrealized_pct": -12.88,
+    "current_value": 409.42,
+    "unrealized_pl": -78.11,
+    "unrealized_pct": -16.02,
     "realized_pl": -13.11,
     "realized_pct": -1.65,
     "dividends": 0.0,
     "dividends_reinvested": 0.0,
-    "total_pl": -75.88,
-    "total_pct": -15.16,
+    "total_pl": -91.22,
+    "total_pct": -18.22,
     "trade_count": 28
   },
   "public_portfolio": {
-    "total": 701.39,
+    "total": 686.06,
     "components": [
       {
         "key": "robinhood_crypto",
         "label": "Robinhood crypto (XCN)",
-        "value": 261.66
+        "value": 246.33
       },
       {
         "key": "xle",
@@ -56,7 +56,7 @@
       }
     ],
     "note": "Some holdings are kept private and are not included in this total.",
-    "as_of": "Dec 3, 2026 4:46 PM CT"
+    "as_of": "Dec 4, 2026 7:20 AM CT"
   },
   "holdings": [
     {
@@ -87,7 +87,7 @@
       "symbol": "ICP",
       "asset_type": "crypto",
       "quantity": 0.0,
-      "price": 1.8982,
+      "price": 1.8257,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": -0.0,
@@ -111,10 +111,10 @@
       "symbol": "XCN",
       "asset_type": "crypto",
       "quantity": 89688.0,
-      "price": 0.00291747,
+      "price": 0.00274649,
       "cost_basis": 324.91,
-      "market_value": 261.66,
-      "unrealized_pl": -63.25,
+      "market_value": 246.33,
+      "unrealized_pl": -78.58,
       "realized_pl": 0.0,
       "platform": "Robinhood",
       "avg_cost": 0.003622669699402373
@@ -579,7 +579,7 @@
         "quantity": 0.0,
         "cost_basis": 0.0,
         "avg_cost": null,
-        "price": 0.00291747,
+        "price": 0.00274649,
         "market_value": 0.0,
         "unrealized_pl": 0.0,
         "none_yet": true,
@@ -588,7 +588,7 @@
     }
   },
   "monthly_dividends": {
-    "as_of": "2026-12-03T22:45:46.922Z",
+    "as_of": "2026-12-04T13:19:33.000Z",
     "holdings": [
       {
         "symbol": "AGNC",
