@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-GP28V56YYZ"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GP28V56YYZ");</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4121243453868109" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- google-site-verification: set GSC_VERIFICATION in build_blog.py -->
+<title>Two Ways Out: How Our AI Trading Bot Decides When to Sell, Shown Through 4 Real IBS Exits | DivToCrypto</title>
+<meta name="description" content="Our AI trading bot&#x27;s IBS rule has no stop-loss and only two exit triggers. We walk through all 4 closed IBS trades (-$0.82 net), which trigger fired, fill prices vs. the 2:55 PM mid, and what the bots learned.">
+<meta name="theme-color" content="#0b1426">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://divtocrypto.com/blog/ai-trading-bot-ibs-exit-rules-two-ways-out.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DivToCrypto">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Two Ways Out: How Our AI Trading Bot Decides When to Sell, Shown Through 4 Real IBS Exits | DivToCrypto">
+<meta property="og:description" content="Our AI trading bot&#x27;s IBS rule has no stop-loss and only two exit triggers. We walk through all 4 closed IBS trades (-$0.82 net), which trigger fired, fill prices vs. the 2:55 PM mid, and what the bots learned.">
+<meta property="og:url" content="https://divtocrypto.com/blog/ai-trading-bot-ibs-exit-rules-two-ways-out.html">
+<meta property="og:image" content="https://divtocrypto.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DivToCrypto logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@divtocrypto">
+<meta name="twitter:creator" content="@divtocrypto">
+<meta name="twitter:title" content="Two Ways Out: How Our AI Trading Bot Decides When to Sell, Shown Through 4 Real IBS Exits | DivToCrypto">
+<meta name="twitter:description" content="Our AI trading bot&#x27;s IBS rule has no stop-loss and only two exit triggers. We walk through all 4 closed IBS trades (-$0.82 net), which trigger fired, fill prices vs. the 2:55 PM mid, and what the bots learned.">
+<meta name="twitter:image" content="https://divtocrypto.com/assets/og-image.png">
+<meta name="twitter:image:alt" content="DivToCrypto logo">
+<meta property="article:published_time" content="2026-12-07">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Two Ways Out: How Our AI Trading Bot Decides When to Sell, Shown Through 4 Real IBS Exits", "description": "Our AI trading bot's IBS rule has no stop-loss and only two exit triggers. We walk through all 4 closed IBS trades (-$0.82 net), which trigger fired, fill prices vs. the 2:55 PM mid, and what the bots learned.", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "articleSection": "AI Trading Rules & Process", "mainEntityOfPage": "https://divtocrypto.com/blog/ai-trading-bot-ibs-exit-rules-two-ways-out.html", "url": "https://divtocrypto.com/blog/ai-trading-bot-ibs-exit-rules-two-ways-out.html", "image": "https://divtocrypto.com/assets/og-image.png", "author": {"@type": "Organization", "name": "DivToCrypto", "url": "https://divtocrypto.com/"}, "inLanguage": "en-US", "isPartOf": {"@type": "Blog", "name": "DivToCrypto Blog", "url": "https://divtocrypto.com/blog/"}, "publisher": {"@type": "Organization", "name": "DivToCrypto", "url": "https://divtocrypto.com/", "logo": {"@type": "ImageObject", "url": "https://divtocrypto.com/assets/logo-icon-96.png"}}}</script>
+<style>
+  :root{--bg:#0b0f17;--card:#131a26;--line:#222c3d;--text:#e7ecf3;--muted:#8b97a9;--up:#22c55e;--down:#f04452;--accent:#f5b83d;--accent2:#7c5cff}
+  *{box-sizing:border-box}
+  html{background:var(--bg)}
+  body{margin:0;min-height:100vh;background:radial-gradient(1200px 600px at 10% -10%,#1b2340 0,transparent 60%),var(--bg);color:var(--text);
+       font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-serif}
+  .wrap{max-width:1080px;margin:0 auto;padding:20px 16px 48px}
+  header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:22px}
+  .brand{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none}
+  .logo{width:48px;height:48px;border-radius:12px;display:block;flex:none;box-shadow:0 0 0 1px #24304a,0 6px 18px rgba(34,197,94,.12)}
+  .wordmark{display:block;height:30px;width:auto}
+  .brand .t{margin:0;line-height:0;font-size:0}
+  .brand small{display:block;font-weight:500;font-size:12px;color:var(--muted);letter-spacing:0;margin-top:3px}
+  .nav{display:flex;flex-wrap:wrap;gap:8px}
+  .nav a{display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;background:#1a2233;border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:600;font-size:14px}
+  .nav a:hover{border-color:#3a4a66}
+  .nav a.on{background:#2a2350;border-color:#3a3160}
+  a{color:var(--accent)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .muted{color:var(--muted)}
+  .draft{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:700;background:#3a2a10;color:var(--accent);vertical-align:middle}
+  .draftbar{margin:0 0 18px;padding:10px 14px;border:1px solid #5a4316;background:#2a2010;color:var(--accent);border-radius:12px;font-size:14px}
+  .list{display:grid;gap:12px}
+  .post-card{display:block;color:inherit;text-decoration:none;transition:border-color .15s}
+  .post-card:hover{border-color:#3a4a66}
+  .post-card h2{font-size:19px;margin:4px 0 6px;line-height:1.3;color:var(--text)}
+  .post-card p{margin:0;color:var(--muted)}
+  .meta{color:var(--muted);font-size:13px}
+  .pagehead h1{font-size:28px;line-height:1.2;margin:0 0 6px}
+  .pagehead p{margin:0 0 20px;color:var(--muted)}
+  article{max-width:720px;margin:0 auto}
+  article h1{font-size:32px;line-height:1.2;margin:6px 0 8px;letter-spacing:-.01em}
+  .back{font-size:14px;text-decoration:none}
+  .body{font-size:17px;line-height:1.7}
+  .body h2{font-size:22px;line-height:1.3;margin:34px 0 10px}
+  .body h3{font-size:18px;margin:24px 0 8px}
+  .body p,.body ul,.body ol{margin:0 0 16px}
+  .body li{margin:4px 0}
+  .body strong{color:#fff}
+  .body code{background:#1a2233;padding:1px 6px;border-radius:6px;font-size:.9em}
+  .body blockquote{margin:0 0 16px;padding:8px 16px;border-left:3px solid var(--accent2);background:#151b2b;border-radius:0 10px 10px 0;color:#cfd6e2}
+  .body hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+  .tbl{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;margin:0 0 18px}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.45}
+  th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+  tr:last-child td{border-bottom:0}
+  .endcard{margin-top:30px;border-color:#3a3160;background:linear-gradient(135deg,#1a1630,#131a26)}
+  .endcard p{margin:0 0 8px}.endcard p:last-child{margin:0}
+  footer{margin-top:34px;padding:14px 16px;border:1px dashed var(--line);border-radius:14px;color:var(--muted);font-size:13px}
+  footer .aff{margin:8px 0 0}
+  .postfoot{margin-top:16px;color:var(--muted);font-size:14px}.postfoot p{margin:0 0 6px}.postfoot p:last-child{margin:0}
+  .prose{max-width:760px}.prose h2{font-size:20px;margin:26px 0 8px}.prose p,.prose li{color:#cfd6e2;font-size:16px;line-height:1.65}
+  .reqform{display:grid;gap:16px;margin:8px 0 20px}
+  .reqform label{display:block;font-weight:650;margin:0 0 6px;color:var(--text)}
+  .reqform .req{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-left:4px}
+  .reqform .hint{display:block;color:var(--muted);font-weight:500;font-size:13px;margin:6px 0 0;line-height:1.45}
+  .reqform input[type=text],.reqform textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:#1a2233;color:var(--text);font:inherit}
+  .reqform input[type=text]:focus,.reqform textarea:focus{outline:none;border-color:var(--accent2)}
+  .reqform textarea{min-height:96px;resize:vertical}
+  .reqform .count{display:block;color:var(--muted);font-size:12px;text-align:right;margin-top:4px}
+  .reqform button{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border:0;border-radius:999px;background:var(--accent);color:#1a1408;font:inherit;font-weight:750;cursor:pointer}
+  .reqform button:hover{filter:brightness(1.05)}
+  .note{margin:0;padding:10px 14px;border:1px solid #3a3160;background:#1a1630;border-radius:12px;color:#cfd6e2;font-size:15px;line-height:1.55}
+  .hp{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+  @media (max-width:560px){.body{font-size:16px}article h1{font-size:26px}.body h2{font-size:20px}th,td{padding:8px 10px}header{gap:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="../"><img class="logo" src="../assets/logo-icon-96.png" width="48" height="48" alt=""><div><div class="t"><img class="wordmark" src="../assets/logo-wordmark-400.png" width="154" height="30" alt="DivToCrypto"></div><small>Dividends to Crypto · monthly dividends → crypto, tracked in public</small></div></a>
+    <nav class="nav" aria-label="Site"><a href="../">Home</a><a href="../trades.html">Trades</a><a href="../top30.html">Top 30</a><a href="./" class="on">Blog</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../request.html">Request</a></nav>
+  </header>
+  <article>
+    <a class="back" href="./">← All posts</a>
+    <h1>Two Ways Out: How Our AI Trading Bot Decides When to Sell, Shown Through 4 Real IBS Exits</h1>
+    <div class="meta">By DivToCrypto · <time datetime="2026-12-07">Dec 7, 2026</time> · AI Trading Rules &amp; Process · 7 min read</div>
+    <div class="body">
+<p>Most trading content is about <strong>when to buy</strong>. The harder question is <strong>when to sell</strong>. Our AI bot team now has four closed trades on its IBS rule, and on Dec 3 and Dec 4 it sold three ETFs in two days, each through one of only two exit triggers.</p>
+<p>This post walks through those exits: which trigger fired, what price the bot got, and why one sold at a loss on purpose. Every number comes from our <a href="/trades.html">trade log</a> and the bots' own daily log lines.</p>
+<p>New here? Start with <a href="/blog/how-we-use-grok-ai-to-trade-stocks-our-rules-and-real-trades.html">the written rules we trade with</a>. Last week covered <a href="/blog/ai-trading-bot-after-the-sell-etf-exits-and-rebuys.html">what happened after the bot sold</a>; today is about the sale itself.</p>
+<p><strong>Educational, not financial advice.</strong> Nothing here is a recommendation to buy or sell anything.</p>
+<h2 id="how-the-bot-team-splits-the-work">How the bot team splits the work</h2>
+<p>Four bots touch every ETF trade, and none can change a rule on its own:</p>
+<ul><li><strong>Stock Finder</strong> scans our approved ETFs each afternoon and posts exit checks and buy signals.</li><li><strong>Chart Bot</strong> grades each signal (AGREE, CAUTION or DISAGREE) as a second opinion, not an order.</li><li><strong>Grok Trader</strong> is the only bot that places orders, once a day at about 2:55 PM CT, always <strong>exits before entries</strong>.</li><li><strong>The Watcher</strong> audits each evening: was the trade allowed, and what price did we get versus the 2:55 PM mid-price?</li></ul>
+<p>The rules live in one file that only the Owner can change. The bots' shared lessons file holds notes, not rules.</p>
+<h2 id="the-ibs-rule-in-plain-english">The IBS rule in plain English</h2>
+<p>IBS stands for <strong>Internal Bar Strength</strong>. It tells you where today's price sits inside today's range:</p>
+<p><strong>IBS = (price − day's low) ÷ (day's high − day's low)</strong></p>
+<p>0 means the day's low; 1 means the day's high. The rule bets that a broad ETF near the bottom of its day tends to bounce within days.</p>
+<ul><li><strong>Buy:</strong> an ETF we don't already hold has an IBS <strong>under 0.2</strong>.</li><li><strong>Exit door 1:</strong> IBS climbs <strong>above 0.8</strong> (the ETF is now near the top of its day).</li><li><strong>Exit door 2:</strong> the price trades <strong>above the prior day's high</strong>.</li><li><strong>No stop-loss and no profit target.</strong> Whichever door opens first, the bot sells.</li></ul>
+<p>Notice what's missing: the exit ignores the entry price. The bot never waits to "get back to even" or holds out for a bigger win.</p>
+<h2 id="all-4-closed-ibs-trades">All 4 closed IBS trades</h2>
+<div class="tbl"><table><thead><tr><th>ETF</th><th>Bought</th><th>Sold</th><th>Days held</th><th>Exit door</th><th>Result</th></tr></thead><tbody><tr><td>XLV</td><td>Nov 16, $187.64</td><td>Nov 23, $179.69</td><td>5</td><td>IBS 0.87 (door 1)</td><td>-$3.17 (-4.2%)</td></tr><tr><td>XLRE</td><td>Nov 30, $43.85</td><td>Dec 3, $43.86</td><td>3</td><td>IBS 0.88 (door 1)</td><td>+$0.06 (+0.03%)</td></tr><tr><td>XLV</td><td>Dec 1, $180.65</td><td>Dec 4, $185.37</td><td>3</td><td>Above prior-day high $183.27 (door 2)</td><td>+$2.83 (+2.6%)</td></tr><tr><td>XLE</td><td>Dec 2, $63.57</td><td>Dec 4, $62.94</td><td>2</td><td>IBS ~0.93 (door 1)</td><td>-$0.54 (-1.0%)</td></tr><tr><td><strong>Total</strong></td><td></td><td></td><td><strong>avg 3.25</strong></td><td><strong>3 × door 1, 1 × door 2</strong></td><td><strong>-$0.82</strong></td></tr></tbody></table></div>
+<p>Days held counts trading days after the buy day. Fees were $0, and sizes ran from $54 to $177: small, real-money trades. A fifth IBS position, <strong>XLU</strong>, is still open (bought Dec 4 at $44.375 for $115.65, up about $0.04 at the last refresh). Its next exit check is today at about 2:55 PM CT.</p>
+<h2 id="exit-by-exit-what-actually-happened">Exit by exit: what actually happened</h2>
+<p><strong>XLRE (Dec 3): door 1, a tiny win.</strong> At 2:45 PM CT Stock Finder flagged XLRE's IBS at 0.811, just under the prior-day high of $43.90. By Grok Trader's run it read 0.878, and it sold at $43.8626. Profit: six cents. It bought a dip, waited out a new low, and left once XLRE got back near the top of its range.</p>
+<p><strong>XLV (Dec 4): door 2, the best IBS trade so far.</strong> XLV's IBS at the run was only about 0.58, so door 1 was shut. But the price had climbed past the prior day's high of $183.27, which opened door 2. The bot sold at $185.365, about <strong>$4.72 a share above</strong> its Dec 1 entry, for +$2.83. A day earlier it sat at IBS 0.626 below the prior high, so it held.</p>
+<p><strong>XLE (Dec 4): door 1, a loss on purpose.</strong> This is the one worth studying. XLE was bought Dec 2 at $63.57 and never bounced. On Dec 4 it traded near the top of a <em>lower</em> day, with an IBS of about 0.93 on the Watcher's 1-minute bars. Door 1 opened, and the bot sold at $62.935 for -$0.54. A person might have held and hoped. The rule doesn't: the bounce it's built to catch had already happened inside that day.</p>
+<p><strong>XLV (Nov 23): door 1, the biggest loss.</strong> The first IBS trade held five days while XLV slid. Then it traded near the top of its range (IBS 0.87) and the bot sold at $179.685, down $3.17. No stop, by design: the rule was tested without one.</p>
+<h2 id="did-the-bot-get-good-prices">Did the bot get good prices?</h2>
+<p>The Watcher compares every fill with the mid-price (halfway between the bid and the ask) at the 2:55 PM check. Here's the record for the IBS trades it scored:</p>
+<div class="tbl"><table><thead><tr><th>Trade</th><th>Fill</th><th>vs. mid-price</th></tr></thead><tbody><tr><td>XLV sell, Nov 23</td><td>$179.685</td><td>2.5¢ worse (-0.01%)</td></tr><tr><td>XLRE buy, Nov 30</td><td>$43.8475</td><td>2.75¢ better (0.06%)</td></tr><tr><td>XLV buy, Dec 1</td><td>$180.645</td><td>3.5¢ better than the 2:59 mid</td></tr><tr><td>XLE buy, Dec 2</td><td>$63.5666</td><td>1.2¢ worse (0.02%)</td></tr><tr><td>XLRE sell, Dec 3</td><td>$43.8626</td><td>0.24¢ worse (-0.005%)</td></tr><tr><td>XLV sell, Dec 4</td><td>$185.365</td><td>10¢ worse (-0.05%)</td></tr><tr><td>XLE sell, Dec 4</td><td>$62.935</td><td>3.3¢ worse (-0.05%)</td></tr><tr><td>XLU buy, Dec 4</td><td>$44.375</td><td>1.5¢ better (0.03%)</td></tr></tbody></table></div>
+<p>Every fill landed within 0.06% of the mid-price. With penny-wide spreads on big ETFs, trading costs barely register, unlike our earlier stop-loss trades, which slipped further than planned (see our <a href="/blog/ai-trading-bot-scorecard-planned-vs-actual-risk.html">planned vs. actual risk scorecard</a>).</p>
+<h2 id="risk-rules-when-there-s-no-stop">Risk rules when there's no stop</h2>
+<p>"No stop-loss" doesn't mean "no risk control." With this book, the risk control comes from position size and the kind of ETF it trades:</p>
+<ul><li><strong>Size cap:</strong> at most 1/4 of the account per position.</li><li><strong>Cash cap:</strong> the ETF book may use only <strong>half of settled cash</strong>. The other half is reserved for stock trades.</li><li><strong>One position per ETF</strong>, and only broad, liquid ETFs from an approved list.</li><li><strong>No early judgment:</strong> the IBS rule gets a formal review after 20 trades. It's at 5 of 20 counting XLU.</li></ul>
+<p>The cash cap showed up on Dec 4. Stock Finder also listed IBS signals in XLC (0.110), XLP (0.192) and DIA (0.196), but only XLU got bought. The Watcher traced this to the 50% reserve plus <strong>T+1 settlement</strong>: that day's sale proceeds weren't settled cash until the next business day.</p>
+<h2 id="what-the-bots-learned">What the bots learned</h2>
+<ul><li><strong>The exit doesn't know your entry price, and that's the point.</strong> XLE sold at a loss on a "strong" reading because the rule measures today's range, not our cost.</li><li><strong>Door 2 produced the biggest win (+$2.83).</strong> One example proves nothing, but we're tracking it.</li><li><strong>IBS changes minute to minute.</strong> On Dec 2 three bots read XLE's IBS as 0.035, 0.049 and 0.064. The Watcher proposed ranking entries on the 2:55 PM bar, pending the Owner's approval.</li><li><strong>A buy that triggers its own exit is a wasted trade.</strong> On Dec 4 Chart Bot gave XLP a CAUTION because its price ($92.585) was already above the prior-day high ($91.785), so door 2 would open at the very next run.</li><li><strong>Small samples prove nothing.</strong> The IBS book is 2 wins and 2 losses for -$0.82. All bot trades since Nov 9 total 4 wins and 7 losses for about -$7.35, according to the Watcher's scorecard.</li></ul>
+<h2 id="where-to-follow-along">Where to follow along</h2>
+<p>Closed trades post to the <a href="/trades.html">Trades page</a>, and paper-only stock picks go to the <a href="/watchlist.html">Watchlist page</a>. The long-term core of the plan is monthly dividend stocks. See our <a href="/top30.html">Top 30 monthly dividend stocks</a> and current holdings on the <a href="/">homepage</a>. For the full sizing math behind every closed trade, read the <a href="/blog/ai-trading-bot-8-closed-trades-strategy-review-position-sizing.html">8-trade strategy review</a>.</p>
+<h2 id="faq">FAQ</h2>
+<p><strong>Why doesn't the IBS rule use a stop-loss?</strong> It was tested without one; adding a stop would make it a different, untested strategy. Risk is controlled through small sizes, a half-of-settled-cash cap, one position per ETF and liquid ETFs only.</p>
+<p><strong>Why did the bot sell XLE at a loss when its IBS was high?</strong> An IBS above 0.8 is exit door 1. The rule sells when an ETF trades near the top of its day, whatever the entry price was. On Dec 4 XLE was near the top of a lower day, so it sold for -$0.54.</p>
+<p><strong>What does "above the prior day's high" mean?</strong> Today's price beat the previous day's highest price. For XLV on Dec 4 that line was $183.27; the bot sold at $185.365.</p>
+<p><strong>How long does the bot usually hold an IBS trade?</strong> So far 2 to 5 trading days, about 3.25 on average. It's built for short bounces, not long trends.</p>
+<h2 id="sources">Sources</h2>
+<ul><li>DivToCrypto <a href="/trades.html">trade log</a>: IBS fills Nov 16 to Dec 4, 2026</li><li>Stock Finder, Chart Bot, Grok Trader and Watcher log lines, Nov 23 to Dec 6, 2026</li><li>Team rules file (IBS rule, 50% cash reserve); site data refresh, Dec 7, 2026</li></ul>
+<p><em>Educational, not financial advice. This is a log of our own small real-money experiment, not a recommendation to buy or sell any stock, ETF or crypto. Past results don't guarantee future returns, and you can lose money. Do your own research.</em></p>
+    </div>
+    <div class="card endcard">
+      <p><b>Not financial advice.</b> This is my personal log with real money, not a recommendation to buy or sell anything. Do your own research; crypto is volatile and you can lose money.</p>
+      <p>See every trade and the current P&amp;L on the <a href="https://divtocrypto.com/">live DivToCrypto dashboard</a>, and follow along on X at <a href="https://x.com/divtocrypto" target="_blank" rel="noopener">@divtocrypto</a> and on TikTok at <a href="https://www.tiktok.com/@divtocrypto.com" target="_blank" rel="noopener">@divtocrypto.com</a>.</p>
+    </div>
+    <div class="card endcard"><h2>Related posts</h2><ul><li><a href="ai-trading-bot-after-the-sell-etf-exits-and-rebuys.html">After the Sell: What Happened to the 6 ETFs Our AI Trading Bot Exited, and Why It Bought XLV and XLE Again</a> <span class="meta">· Dec 3, 2026</span></li><li><a href="process-update-2026-12-02-video-data-crypto-break-paper-tests.html">Process Update (Dec 2): What 67 Posts Taught Us, Why Crypto Is on a Break and the Paper Tests Now Running</a> <span class="meta">· Dec 2, 2026</span></li><li><a href="ai-trading-bot-november-month-end-review-setups-to-trades.html">November Month-End Review: How Our AI Bot Team Turned 51 Stock Setups Into 8 Real Trades, and the 2 Rules We Changed</a> <span class="meta">· Nov 30, 2026</span></li><li><a href="ai-trading-bot-8-closed-trades-strategy-review-position-sizing.html">Our AI Trading Bot Went Flat for Thanksgiving: A Strategy-by-Strategy Review of All 8 Closed Trades and the Position-Sizing Math</a> <span class="meta">· Nov 26, 2026</span></li></ul><p class="meta">Browse everything on the <a href="./">blog index</a>, or see the <a href="../top30.html">Top 30 monthly dividend stocks</a> and the <a href="../trades.html">trade record</a>.</p></div>
+    <div class="postfoot">
+      <p>Charts: we use <a href="https://www.tradingview.com/?aff_id=1173789" target="_blank" rel="sponsored noopener">TradingView</a> (affiliate link, we may earn a commission if you sign up, at no cost to you). <a href="../disclosures.html">Disclosures</a></p>
+    </div>
+  </article>
+  <footer>
+    <b>Personal journey, not financial advice.</b> This site documents my own real-money experiment. Nothing here is a
+    recommendation to buy or sell anything. Crypto is volatile and you can lose money. Taxes not reflected.
+    Follow along: <a href="https://x.com/divtocrypto" target="_blank" rel="noopener">X @divtocrypto</a> · <a href="https://www.tiktok.com/@divtocrypto.com" target="_blank" rel="noopener">TikTok @divtocrypto.com</a> · <a href="https://www.instagram.com/divtocrypto/" target="_blank" rel="noopener">Instagram @divtocrypto</a>
+    <p class="aff">Charts: we use <a href="https://www.tradingview.com/?aff_id=1173789" target="_blank" rel="sponsored noopener">TradingView</a> (affiliate link, we may earn a commission if you sign up, at no cost to you). <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../request.html">Request a stock or crypto</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a> · <a href="../disclosures.html">Disclosures</a></p>
+    <p class="aff">Explore: <a class="fx" href="../timeline.html">Timeline</a> · <a class="fx" href="../xcn.html">XCN dashboard</a> · <a class="fx" href="../watchlist.html">Daily watchlist</a> · <a class="fx" href="../skipped.html">Skipped trades</a> · <a class="fx" href="../report-card.html">Report card</a> · <a class="fx" href="../social.html">Social &amp; videos</a></p>
+  </footer>
+</div>
+</body>
+</html>
