@@ -1,31 +1,36 @@
 {
   "brand": "Dividends to Crypto",
   "youtube_url": "https://www.youtube.com/@divtocrypto",
-  "updated": "Dec 10, 2026 3:48 PM CT",
-  "prices_as_of": "Dec 10, 2026 3:48 PM CT",
+  "updated": "Dec 10, 2026 4:34 PM CT",
+  "prices_as_of": "Dec 10, 2026 4:34 PM CT",
   "summary": {
-    "total_invested": 591.66,
-    "gross_buys": 1536.17,
+    "total_invested": 662.15,
+    "gross_buys": 1606.66,
     "sell_proceeds": 944.51,
-    "open_cost_basis": 580.84,
-    "current_value": 490.85,
-    "unrealized_pl": -89.99,
-    "unrealized_pct": -15.49,
+    "open_cost_basis": 651.33,
+    "current_value": 563.18,
+    "unrealized_pl": -88.15,
+    "unrealized_pct": -13.53,
     "realized_pl": -10.82,
     "realized_pct": -1.13,
     "dividends": 0.0,
     "dividends_reinvested": 0.0,
-    "total_pl": -100.81,
-    "total_pct": -17.04,
-    "trade_count": 32
+    "total_pl": -98.97,
+    "total_pct": -14.95,
+    "trade_count": 33
   },
   "public_portfolio": {
-    "total": 676.64,
+    "total": 677.97,
     "components": [
       {
         "key": "robinhood_crypto",
         "label": "Robinhood crypto (XCN)",
         "value": 236.57
+      },
+      {
+        "key": "xlf",
+        "label": "XLF",
+        "value": 72.33
       },
       {
         "key": "xlu",
@@ -45,7 +50,7 @@
       {
         "key": "robinhood_cash",
         "label": "Robinhood cash",
-        "value": 141,
+        "value": 70,
         "rounded": true
       },
       {
@@ -56,7 +61,7 @@
       }
     ],
     "note": "Some holdings are kept private and are not included in this total.",
-    "as_of": "Dec 10, 2026 3:48 PM CT"
+    "as_of": "Dec 10, 2026 4:34 PM CT"
   },
   "holdings": [
     {
@@ -87,7 +92,7 @@
       "symbol": "ICP",
       "asset_type": "crypto",
       "quantity": 0.0,
-      "price": 1.5445,
+      "price": 1.54095,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": -0.0,
@@ -146,14 +151,14 @@
     {
       "symbol": "XLF",
       "asset_type": "stock",
-      "quantity": 0.0,
+      "quantity": 1.286548,
       "price": 56.22,
-      "cost_basis": 0.0,
-      "market_value": 0.0,
-      "unrealized_pl": 0.0,
+      "cost_basis": 70.49,
+      "market_value": 72.33,
+      "unrealized_pl": 1.84,
       "realized_pl": -0.52,
       "platform": "Robinhood",
-      "avg_cost": null
+      "avg_cost": 54.79002726676346
     },
     {
       "symbol": "XLRE",
@@ -205,6 +210,17 @@
     }
   ],
   "trades": [
+    {
+      "date": "2026-12-10",
+      "platform": "Robinhood",
+      "asset_type": "stock",
+      "symbol": "XLF",
+      "side": "buy",
+      "quantity": 1.286548,
+      "price": 54.79,
+      "total": 70.49,
+      "notes": "Bot trade (RSI(2)/IBS ETF scan), ~2:49 PM CT."
+    },
     {
       "date": "2026-12-09",
       "platform": "Robinhood",
@@ -612,10 +628,10 @@
     "platforms": {
       "robinhood": {
         "platform": "Robinhood",
-        "trade_count": 30,
-        "gross_buys": 1456.67,
+        "trade_count": 31,
+        "gross_buys": 1527.16,
         "sell_proceeds": 867.15,
-        "net_invested": 589.52,
+        "net_invested": 660.01,
         "realized_pl": -8.68
       },
       "coinbase": {
@@ -644,7 +660,7 @@
     }
   },
   "monthly_dividends": {
-    "as_of": "2026-12-10T13:19:56.000Z",
+    "as_of": "2026-12-10T22:34:04.000Z",
     "holdings": [
       {
         "symbol": "AGNC",
