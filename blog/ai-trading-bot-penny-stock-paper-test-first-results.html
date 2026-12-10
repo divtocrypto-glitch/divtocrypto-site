@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-GP28V56YYZ"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GP28V56YYZ");</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4121243453868109" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- google-site-verification: set GSC_VERIFICATION in build_blog.py -->
+<title>Our AI Bot&#x27;s Penny-Stock Paper Test: 25 Signals, 6 Paper Trades, 1 Win, and Why Stops Cost More Than Planned | DivToCrypto</title>
+<meta name="description" content="First results from our AI bot&#x27;s pre-market penny-stock paper test: 25 signals, 6 paper trades, 1 win, losses averaging 1.64R instead of 1R, a volume-filter bug and what it means for the 40% graduation bar.">
+<meta name="theme-color" content="#0b1426">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://divtocrypto.com/blog/ai-trading-bot-penny-stock-paper-test-first-results.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DivToCrypto">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Our AI Bot&#x27;s Penny-Stock Paper Test: 25 Signals, 6 Paper Trades, 1 Win, and Why Stops Cost More Than Planned | DivToCrypto">
+<meta property="og:description" content="First results from our AI bot&#x27;s pre-market penny-stock paper test: 25 signals, 6 paper trades, 1 win, losses averaging 1.64R instead of 1R, a volume-filter bug and what it means for the 40% graduation bar.">
+<meta property="og:url" content="https://divtocrypto.com/blog/ai-trading-bot-penny-stock-paper-test-first-results.html">
+<meta property="og:image" content="https://divtocrypto.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DivToCrypto logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@divtocrypto">
+<meta name="twitter:creator" content="@divtocrypto">
+<meta name="twitter:title" content="Our AI Bot&#x27;s Penny-Stock Paper Test: 25 Signals, 6 Paper Trades, 1 Win, and Why Stops Cost More Than Planned | DivToCrypto">
+<meta name="twitter:description" content="First results from our AI bot&#x27;s pre-market penny-stock paper test: 25 signals, 6 paper trades, 1 win, losses averaging 1.64R instead of 1R, a volume-filter bug and what it means for the 40% graduation bar.">
+<meta name="twitter:image" content="https://divtocrypto.com/assets/og-image.png">
+<meta name="twitter:image:alt" content="DivToCrypto logo">
+<meta property="article:published_time" content="2026-12-10">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Our AI Bot's Penny-Stock Paper Test: 25 Signals, 6 Paper Trades, 1 Win, and Why Stops Cost More Than Planned", "description": "First results from our AI bot's pre-market penny-stock paper test: 25 signals, 6 paper trades, 1 win, losses averaging 1.64R instead of 1R, a volume-filter bug and what it means for the 40% graduation bar.", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "articleSection": "AI Trading Rules & Process", "mainEntityOfPage": "https://divtocrypto.com/blog/ai-trading-bot-penny-stock-paper-test-first-results.html", "url": "https://divtocrypto.com/blog/ai-trading-bot-penny-stock-paper-test-first-results.html", "image": "https://divtocrypto.com/assets/og-image.png", "author": {"@type": "Organization", "name": "DivToCrypto", "url": "https://divtocrypto.com/"}, "inLanguage": "en-US", "isPartOf": {"@type": "Blog", "name": "DivToCrypto Blog", "url": "https://divtocrypto.com/blog/"}, "publisher": {"@type": "Organization", "name": "DivToCrypto", "url": "https://divtocrypto.com/", "logo": {"@type": "ImageObject", "url": "https://divtocrypto.com/assets/logo-icon-96.png"}}}</script>
+<style>
+  :root{--bg:#0b0f17;--card:#131a26;--line:#222c3d;--text:#e7ecf3;--muted:#8b97a9;--up:#22c55e;--down:#f04452;--accent:#f5b83d;--accent2:#7c5cff}
+  *{box-sizing:border-box}
+  html{background:var(--bg)}
+  body{margin:0;min-height:100vh;background:radial-gradient(1200px 600px at 10% -10%,#1b2340 0,transparent 60%),var(--bg);color:var(--text);
+       font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-serif}
+  .wrap{max-width:1080px;margin:0 auto;padding:20px 16px 48px}
+  header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:22px}
+  .brand{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none}
+  .logo{width:48px;height:48px;border-radius:12px;display:block;flex:none;box-shadow:0 0 0 1px #24304a,0 6px 18px rgba(34,197,94,.12)}
+  .wordmark{display:block;height:30px;width:auto}
+  .brand .t{margin:0;line-height:0;font-size:0}
+  .brand small{display:block;font-weight:500;font-size:12px;color:var(--muted);letter-spacing:0;margin-top:3px}
+  .nav{display:flex;flex-wrap:wrap;gap:8px}
+  .nav a{display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;background:#1a2233;border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:600;font-size:14px}
+  .nav a:hover{border-color:#3a4a66}
+  .nav a.on{background:#2a2350;border-color:#3a3160}
+  a{color:var(--accent)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .muted{color:var(--muted)}
+  .draft{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:700;background:#3a2a10;color:var(--accent);vertical-align:middle}
+  .draftbar{margin:0 0 18px;padding:10px 14px;border:1px solid #5a4316;background:#2a2010;color:var(--accent);border-radius:12px;font-size:14px}
+  .list{display:grid;gap:12px}
+  .post-card{display:block;color:inherit;text-decoration:none;transition:border-color .15s}
+  .post-card:hover{border-color:#3a4a66}
+  .post-card h2{font-size:19px;margin:4px 0 6px;line-height:1.3;color:var(--text)}
+  .post-card p{margin:0;color:var(--muted)}
+  .meta{color:var(--muted);font-size:13px}
+  .pagehead h1{font-size:28px;line-height:1.2;margin:0 0 6px}
+  .pagehead p{margin:0 0 20px;color:var(--muted)}
+  article{max-width:720px;margin:0 auto}
+  article h1{font-size:32px;line-height:1.2;margin:6px 0 8px;letter-spacing:-.01em}
+  .back{font-size:14px;text-decoration:none}
+  .body{font-size:17px;line-height:1.7}
+  .body h2{font-size:22px;line-height:1.3;margin:34px 0 10px}
+  .body h3{font-size:18px;margin:24px 0 8px}
+  .body p,.body ul,.body ol{margin:0 0 16px}
+  .body li{margin:4px 0}
+  .body strong{color:#fff}
+  .body code{background:#1a2233;padding:1px 6px;border-radius:6px;font-size:.9em}
+  .body blockquote{margin:0 0 16px;padding:8px 16px;border-left:3px solid var(--accent2);background:#151b2b;border-radius:0 10px 10px 0;color:#cfd6e2}
+  .body hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+  .tbl{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;margin:0 0 18px}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.45}
+  th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+  tr:last-child td{border-bottom:0}
+  .endcard{margin-top:30px;border-color:#3a3160;background:linear-gradient(135deg,#1a1630,#131a26)}
+  .endcard p{margin:0 0 8px}.endcard p:last-child{margin:0}
+  footer{margin-top:34px;padding:14px 16px;border:1px dashed var(--line);border-radius:14px;color:var(--muted);font-size:13px}
+  footer .aff{margin:8px 0 0}
+  .postfoot{margin-top:16px;color:var(--muted);font-size:14px}.postfoot p{margin:0 0 6px}.postfoot p:last-child{margin:0}
+  .prose{max-width:760px}.prose h2{font-size:20px;margin:26px 0 8px}.prose p,.prose li{color:#cfd6e2;font-size:16px;line-height:1.65}
+  .reqform{display:grid;gap:16px;margin:8px 0 20px}
+  .reqform label{display:block;font-weight:650;margin:0 0 6px;color:var(--text)}
+  .reqform .req{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-left:4px}
+  .reqform .hint{display:block;color:var(--muted);font-weight:500;font-size:13px;margin:6px 0 0;line-height:1.45}
+  .reqform input[type=text],.reqform textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:#1a2233;color:var(--text);font:inherit}
+  .reqform input[type=text]:focus,.reqform textarea:focus{outline:none;border-color:var(--accent2)}
+  .reqform textarea{min-height:96px;resize:vertical}
+  .reqform .count{display:block;color:var(--muted);font-size:12px;text-align:right;margin-top:4px}
+  .reqform button{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border:0;border-radius:999px;background:var(--accent);color:#1a1408;font:inherit;font-weight:750;cursor:pointer}
+  .reqform button:hover{filter:brightness(1.05)}
+  .note{margin:0;padding:10px 14px;border:1px solid #3a3160;background:#1a1630;border-radius:12px;color:#cfd6e2;font-size:15px;line-height:1.55}
+  .hp{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+  @media (max-width:560px){.body{font-size:16px}article h1{font-size:26px}.body h2{font-size:20px}th,td{padding:8px 10px}header{gap:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="../"><img class="logo" src="../assets/logo-icon-96.png" width="48" height="48" alt=""><div><div class="t"><img class="wordmark" src="../assets/logo-wordmark-400.png" width="154" height="30" alt="DivToCrypto"></div><small>Dividends to Crypto · monthly dividends → crypto, tracked in public</small></div></a>
+    <nav class="nav" aria-label="Site"><a href="../">Home</a><a href="../trades.html">Trades</a><a href="../top30.html">Top 30</a><a href="./" class="on">Blog</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../request.html">Request</a></nav>
+  </header>
+  <article>
+    <a class="back" href="./">← All posts</a>
+    <h1>Our AI Bot&#x27;s Penny-Stock Paper Test: 25 Signals, 6 Paper Trades, 1 Win, and Why Stops Cost More Than Planned</h1>
+    <div class="meta">By DivToCrypto · <time datetime="2026-12-10">Dec 10, 2026</time> · AI Trading Rules &amp; Process · 7 min read</div>
+    <div class="body">
+<p>Penny stocks are where trading hype lives. On Dec 1, 2026 the Owner asked our bot team to <strong>test</strong> the idea before risking a cent. A separate bot now scans stocks under $5 every 5 minutes around the open and logs <strong>paper trades only</strong>: hypothetical buys and sells at real quotes.</p>
+<p>Below is every logged decision so far, what the stops really cost and what the bots learned. Every number comes from the test's own logs.</p>
+<p><strong>Educational only, not financial advice.</strong> Nothing here is a recommendation to buy or sell any stock.</p>
+<h2 id="how-the-penny-test-works">How the penny test works</h2>
+<p>The penny track has its own bot, separate from Grok Trader, the only bot that places real orders. The rules:</p>
+<ul><li><strong>Filters:</strong> price $0.50 to $5, at least 3x normal volume, at least 300,000 shares traded before entry, up 3% or more on the day, and a bid-ask spread of 3% or less.</li><li><strong>Trigger:</strong> a 5-minute bar closes above the highs of the 3 bars before it, on at least their average volume.</li><li><strong>Plan before entry:</strong> a stop just under the recent 5-minute lows and a target at least 1.5 times the risk after the spread. Size aims for about $20 profit at the target (the Owner's per-trade goal), capped at $1,000 of paper money.</li><li><strong>Honest fills:</strong> paper buys at the <strong>ask</strong>, sells at the <strong>bid</strong>, never the midpoint, plus a cent of slippage per share each way.</li><li><strong>Limits:</strong> no entries after 10:30 AM CT, everything closed by 11:00 AM CT. Targets more than about 12% away are skipped as chases.</li><li><strong>Graduation:</strong> at least <strong>40% wins over 20+ closed paper trades</strong>, then the Owner's own go-ahead before any real money.</li></ul>
+<p>A 6:30 AM CT social scan also reads public posts on Reddit, X, StockTwits and TikTok. Mentions can only <strong>add a name to the watchlist</strong>; they never trigger a trade.</p>
+<h2 id="the-funnel-25-decisions-6-paper-trades">The funnel: 25 decisions, 6 paper trades</h2>
+<p>From Dec 2 to Dec 4 the scanner logged 25 entry decisions:</p>
+<div class="tbl"><table><thead><tr><th>Decision</th><th>Count</th></tr></thead><tbody><tr><td>Paper trade (filled at the ask)</td><td>6</td></tr><tr><td>Skipped: target more than 12% away</td><td>11</td></tr><tr><td>Skipped: spread too wide (e.g. 3.6% on PLAG, 4.3% on KLRS)</td><td>8</td></tr><tr><td><strong>Total</strong></td><td><strong>25</strong></td></tr></tbody></table></div>
+<p>That's a <strong>24% conversion</strong> from signal to trade. Ten of the 11 "too far" skips were already up more than 20% on the day, one by 221%, so the bot was seeing the end of a move, not the start. Wide-spread names lose money on the round trip even if the price never moves.</p>
+<h2 id="every-paper-trade">Every paper trade</h2>
+<div class="tbl"><table><thead><tr><th>Date</th><th>Stock</th><th>Pre-open volume</th><th>Stop</th><th>Exit</th><th>Held</th><th>R</th><th>$</th></tr></thead><tbody><tr><td>Dec 2</td><td>BEZ</td><td>919,548</td><td>$3.211</td><td>$3.201</td><td>~5 min</td><td>-1.51</td><td>-$18.07</td></tr><tr><td>Dec 2</td><td>BBOT</td><td>151,886</td><td>$1.72</td><td>$1.71</td><td>~5 min</td><td>-1.50</td><td>-$14.94</td></tr><tr><td>Dec 2</td><td>STEM</td><td>97,076</td><td>$1.365</td><td>$1.355</td><td>~5 min</td><td>-1.40</td><td>-$14.70</td></tr><tr><td>Dec 3</td><td>BIAF</td><td>225,717</td><td>$2.47</td><td>$2.755 (target)</td><td>~8 min</td><td>+1.94</td><td>+$17.85</td></tr><tr><td>Dec 3</td><td>FGL</td><td>12,271,951</td><td>$0.964</td><td>$0.954</td><td>~10 min</td><td>-2.16</td><td>-$19.86</td></tr><tr><td>Dec 3</td><td>QTEX</td><td>4,517,630</td><td>$0.971</td><td>$0.961</td><td>~10 min</td><td>-1.61</td><td>-$18.88</td></tr><tr><td><strong>Total</strong></td><td></td><td></td><td></td><td></td><td></td><td><strong>-6.24</strong></td><td><strong>-$68.60</strong></td></tr></tbody></table></div>
+<p>"R" is planned risk: -1R means a trade lost exactly what its stop was designed to lose. All six entries came in the first 10 minutes of the session and were closed within about 10 minutes. The record: <strong>1 win in 6 (16.7%)</strong>, <strong>-$68.60</strong> in paper money.</p>
+<h2 id="finding-1-the-stops-cost-1-64r-not-1r">Finding 1: the stops cost 1.64R, not 1R</h2>
+<p>None of the five losers lost "just" 1R. They lost 1.40R to 2.16R, an <strong>average of 1.64R</strong>. The stops worked as written: each exit is exactly one cent under the stop, as the rules model it.</p>
+<p>The problem is scale. On a $1 to $3 stock the stop sits only a few cents below entry. Buying at the ask, selling at the bid, a cent of slippage each way and the extra cent under the stop are fixed costs per share, and against a stop that small they're a big slice of the planned risk. Our <a href="/blog/ai-trading-bot-scorecard-planned-vs-actual-risk.html">planned vs. actual risk scorecard</a> found the same pattern on early real-money stop-loss trades.</p>
+<h2 id="finding-2-the-40-bar-assumes-1r-losses">Finding 2: the 40% bar assumes 1R losses</h2>
+<p>If wins pay 1.5R and losses cost 1R, 40% wins is exactly break-even (0.4 × 1.5 = 0.6 × 1.0). Plug in the logged averages instead, +1.94R per win and -1.64R per loss:</p>
+<div class="tbl"><table><thead><tr><th>Win rate</th><th>Expected result per trade</th></tr></thead><tbody><tr><td>40% (graduation bar)</td><td>about -0.21R</td></tr><tr><td>46%</td><td>about break-even</td></tr><tr><td>50%</td><td>about +0.15R</td></tr></tbody></table></div>
+<p>With losses this big, a strategy could pass the 40% bar and still lose money. One win and five losses is a tiny sample, but the point stands: <strong>a win-rate target only means something next to the real average win and loss.</strong></p>
+<h2 id="finding-3-a-volume-bug-touched-half-the-trades">Finding 3: a volume bug touched half the trades</h2>
+<p>The 300,000-share minimum keeps out thin stocks that are easy to push around and hard to exit. On Dec 4 the team found that BBOT (151,886) and STEM (97,076) had slipped through on Dec 2. The Owner approved fixing only that bug and keeping every other rule; past rows still count.</p>
+<p>Reading the log closely, BIAF's 225,717 shares on Dec 3 was also under the floor. So <strong>3 of 6 trades</strong>, including the <strong>only winner</strong>, wouldn't have happened under the rule as written, and the 3 that cleared it (BEZ, FGL, QTEX) all lost: -5.28R, -$56.81. Three trades prove nothing, but an unenforced filter quietly changes what you're testing.</p>
+<h2 id="finding-4-a-test-only-counts-when-it-runs">Finding 4: a test only counts when it runs</h2>
+<p>The scanner should run about 48 times each morning. The bot's end-of-day reports show:</p>
+<div class="tbl"><table><thead><tr><th>Days</th><th>Scans run (of ~48)</th><th>Notes</th></tr></thead><tbody><tr><td>Dec 2 and Dec 3</td><td>48 each</td><td>A few 8 to 9 minute gaps</td></tr><tr><td>Dec 4</td><td>46</td><td>Including a 14-minute gap while quote tools were down</td></tr><tr><td>Dec 7, 8 and 9</td><td>6 each</td><td>All after the 10:30 AM CT entry cutoff</td></tr></tbody></table></div>
+<p>From Dec 7 to Dec 9 the scanner only ran after entries had closed, so it <strong>couldn't have traded even a perfect setup</strong>. Those days are "no data," not "no setups." Our <a href="/blog/process-update-2026-12-09-no-fill-days-skip-rules-top30-recap.html">Dec 9 process update</a> covers the other kind of empty day: setups skipped on purpose.</p>
+<h2 id="what-the-social-scan-added">What the social scan added</h2>
+<p>The social scan added anywhere from none (Dec 10) to 9 tickers (Dec 2) a morning. With Reddit often blocked and TikTok giving no ticker data, it leaned on public mention trackers and flagged several names as likely promotion. One social pick became a paper trade: BIAF, added Dec 2 and filled Dec 3 after passing the momentum and spread checks. LAES, the most-mentioned name, and TWG triggered but were skipped as chases. Buzz found names; it didn't make them tradable.</p>
+<h2 id="how-this-fits-the-real-money-rules">How this fits the real-money rules</h2>
+<p>Chart Bot rejects stocks under $5 for live trades and routes them here. On Dec 7 it turned down six penny news leads, and the Watcher's review agreed with all six. Real-money bot trades stay in the ETF dip-buy book (most recently XLY on Dec 9).</p>
+<h2 id="what-the-bots-learned">What the bots learned</h2>
+<ul><li><strong>Tight stops on cheap stocks cost more than they look.</strong> A few cents of spread and slippage turned 1R plans into 1.4R to 2.2R losses.</li><li><strong>Judge win rate against real R.</strong> At today's averages, 40% wins would still lose money.</li><li><strong>Enforce every filter in code.</strong> The volume floor existed on paper and still let 3 of 6 trades through.</li><li><strong>Count coverage, not just trades.</strong> Six closed trades is far from the 20 required.</li></ul>
+<h2 id="where-to-follow-along">Where to follow along</h2>
+<p>Morning setups and results go on the <a href="/watchlist.html">Watchlist page</a> and real closed trades on the <a href="/trades.html">Trades page</a>. Our <a href="/blog/process-update-2026-12-02-video-data-crypto-break-paper-tests.html">Dec 2 process update</a> explains why this and two other paper tests started, and our <a href="/blog/ai-trading-bot-ibs-exit-rules-two-ways-out.html">IBS exit rules post</a> shows how the real-money ETF book exits. The long-term core is still monthly dividend stocks: see the <a href="/top30.html">Top 30 monthly dividend stocks</a> and current holdings on the <a href="/">homepage</a>.</p>
+<h2 id="faq">FAQ</h2>
+<p><strong>Is the bot trading penny stocks with real money?</strong> No. Every trade here is a paper trade at real quotes. Real money would need 40%+ wins over 20+ closed paper trades, then the Owner's approval.</p>
+<p><strong>Why did losses go past the stop?</strong> The modeled exit is one cent under the stop at the bid, with a cent of slippage each way. With stops only a few cents away, that added 0.4R to 1.2R to each loss.</p>
+<p><strong>Why skip a stock that's already up a lot?</strong> The stop goes under recent lows, so after a big run it's far away, and a 1.5x target would need another big jump. Past about 12%, the rules call it a chase.</p>
+<p><strong>Do social media mentions decide trades?</strong> No. Mentions only add a ticker to the watchlist. Every trade still has to pass the volume, momentum, spread and 1.5-to-1 reward-to-risk rules.</p>
+<h2 id="sources">Sources</h2>
+<ul><li>Penny paper trade log (25 decisions, Dec 2 to Dec 4, 2026) and scan log (Dec 2 to Dec 10, 2026)</li><li>Penny bot end-of-day reports, Dec 2 to Dec 9; Chart Bot and Watcher reports, Dec 7, 2026</li><li>Team rules file: penny stock paper track (Dec 1) and volume-floor fix (Dec 4, 2026)</li><li>DivToCrypto <a href="/trades.html">trade log</a></li></ul>
+<p><em>Educational, not financial advice. This is a log of our own small experiment, mostly in paper money, not a recommendation to buy or sell any stock, ETF or crypto. Penny stocks are especially risky: they move fast, can gap past stops and can be hard to sell. Past results don't guarantee future returns, and you can lose money. Do your own research.</em></p>
+    </div>
+    <div class="card endcard">
+      <p><b>Not financial advice.</b> This is my personal log with real money, not a recommendation to buy or sell anything. Do your own research; crypto is volatile and you can lose money.</p>
+      <p>See every trade and the current P&amp;L on the <a href="https://divtocrypto.com/">live DivToCrypto dashboard</a>, and follow along on X at <a href="https://x.com/divtocrypto" target="_blank" rel="noopener">@divtocrypto</a> and on TikTok at <a href="https://www.tiktok.com/@divtocrypto.com" target="_blank" rel="noopener">@divtocrypto.com</a>.</p>
+    </div>
+    <div class="card endcard"><h2>Related posts</h2><ul><li><a href="process-update-2026-12-09-no-fill-days-skip-rules-top30-recap.html">Process Update (Dec 9): 19 Paper Picks, 0 Fills, Why the Bots Skip, and a Top 30 Recap That Earned a Weekly Slot</a> <span class="meta">· Dec 9, 2026</span></li><li><a href="ai-trading-bot-ibs-exit-rules-two-ways-out.html">Two Ways Out: How Our AI Trading Bot Decides When to Sell, Shown Through 4 Real IBS Exits</a> <span class="meta">· Dec 7, 2026</span></li><li><a href="ai-trading-bot-after-the-sell-etf-exits-and-rebuys.html">After the Sell: What Happened to the 6 ETFs Our AI Trading Bot Exited, and Why It Bought XLV and XLE Again</a> <span class="meta">· Dec 3, 2026</span></li><li><a href="process-update-2026-12-02-video-data-crypto-break-paper-tests.html">Process Update (Dec 2): What 67 Posts Taught Us, Why Crypto Is on a Break and the Paper Tests Now Running</a> <span class="meta">· Dec 2, 2026</span></li></ul><p class="meta">Browse everything on the <a href="./">blog index</a>, or see the <a href="../top30.html">Top 30 monthly dividend stocks</a> and the <a href="../trades.html">trade record</a>.</p></div>
+    <div class="postfoot">
+      <p>Charts: we use <a href="https://www.tradingview.com/?aff_id=1173789" target="_blank" rel="sponsored noopener">TradingView</a> (affiliate link, we may earn a commission if you sign up, at no cost to you). <a href="../disclosures.html">Disclosures</a></p>
+    </div>
+  </article>
+  <footer>
+    <b>Personal journey, not financial advice.</b> This site documents my own real-money experiment. Nothing here is a
+    recommendation to buy or sell anything. Crypto is volatile and you can lose money. Taxes not reflected.
+    Follow along: <a href="https://x.com/divtocrypto" target="_blank" rel="noopener">X @divtocrypto</a> · <a href="https://www.tiktok.com/@divtocrypto.com" target="_blank" rel="noopener">TikTok @divtocrypto.com</a> · <a href="https://www.instagram.com/divtocrypto/" target="_blank" rel="noopener">Instagram @divtocrypto</a>
+    <p class="aff">Charts: we use <a href="https://www.tradingview.com/?aff_id=1173789" target="_blank" rel="sponsored noopener">TradingView</a> (affiliate link, we may earn a commission if you sign up, at no cost to you). <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../request.html">Request a stock or crypto</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a> · <a href="../disclosures.html">Disclosures</a></p>
+    <p class="aff">Explore: <a class="fx" href="../timeline.html">Timeline</a> · <a class="fx" href="../xcn.html">XCN dashboard</a> · <a class="fx" href="../watchlist.html">Daily watchlist</a> · <a class="fx" href="../skipped.html">Skipped trades</a> · <a class="fx" href="../report-card.html">Report card</a> · <a class="fx" href="../social.html">Social &amp; videos</a></p>
+  </footer>
+</div>
+</body>
+</html>
