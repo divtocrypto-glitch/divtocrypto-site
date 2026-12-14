@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-GP28V56YYZ"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-GP28V56YYZ");</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4121243453868109" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- google-site-verification: set GSC_VERIFICATION in build_blog.py -->
+<title>Four Open Trades, No Stop-Losses: How Our AI Trading Bot Manages Losing Positions, and What a Few Minutes of Timing Cost | DivToCrypto</title>
+<meta name="description" content="Our AI trading bot holds 4 ETFs with no stop-loss, down $9.16 combined. We show each exit line, why one IBS trade has no time limit, and how runs that fired too late or too early changed real fills.">
+<meta name="theme-color" content="#0b1426">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://divtocrypto.com/blog/ai-trading-bot-four-open-etf-trades-no-stops-timing.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DivToCrypto">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Four Open Trades, No Stop-Losses: How Our AI Trading Bot Manages Losing Positions, and What a Few Minutes of Timing Cost | DivToCrypto">
+<meta property="og:description" content="Our AI trading bot holds 4 ETFs with no stop-loss, down $9.16 combined. We show each exit line, why one IBS trade has no time limit, and how runs that fired too late or too early changed real fills.">
+<meta property="og:url" content="https://divtocrypto.com/blog/ai-trading-bot-four-open-etf-trades-no-stops-timing.html">
+<meta property="og:image" content="https://divtocrypto.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DivToCrypto logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@divtocrypto">
+<meta name="twitter:creator" content="@divtocrypto">
+<meta name="twitter:title" content="Four Open Trades, No Stop-Losses: How Our AI Trading Bot Manages Losing Positions, and What a Few Minutes of Timing Cost | DivToCrypto">
+<meta name="twitter:description" content="Our AI trading bot holds 4 ETFs with no stop-loss, down $9.16 combined. We show each exit line, why one IBS trade has no time limit, and how runs that fired too late or too early changed real fills.">
+<meta name="twitter:image" content="https://divtocrypto.com/assets/og-image.png">
+<meta name="twitter:image:alt" content="DivToCrypto logo">
+<meta property="article:published_time" content="2026-12-14">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Four Open Trades, No Stop-Losses: How Our AI Trading Bot Manages Losing Positions, and What a Few Minutes of Timing Cost", "description": "Our AI trading bot holds 4 ETFs with no stop-loss, down $9.16 combined. We show each exit line, why one IBS trade has no time limit, and how runs that fired too late or too early changed real fills.", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "articleSection": "AI Trading Rules & Process", "mainEntityOfPage": "https://divtocrypto.com/blog/ai-trading-bot-four-open-etf-trades-no-stops-timing.html", "url": "https://divtocrypto.com/blog/ai-trading-bot-four-open-etf-trades-no-stops-timing.html", "image": "https://divtocrypto.com/assets/og-image.png", "author": {"@type": "Organization", "name": "DivToCrypto", "url": "https://divtocrypto.com/"}, "inLanguage": "en-US", "isPartOf": {"@type": "Blog", "name": "DivToCrypto Blog", "url": "https://divtocrypto.com/blog/"}, "publisher": {"@type": "Organization", "name": "DivToCrypto", "url": "https://divtocrypto.com/", "logo": {"@type": "ImageObject", "url": "https://divtocrypto.com/assets/logo-icon-96.png"}}}</script>
+<style>
+  :root{--bg:#0b0f17;--card:#131a26;--line:#222c3d;--text:#e7ecf3;--muted:#8b97a9;--up:#22c55e;--down:#f04452;--accent:#f5b83d;--accent2:#7c5cff}
+  *{box-sizing:border-box}
+  html{background:var(--bg)}
+  body{margin:0;min-height:100vh;background:radial-gradient(1200px 600px at 10% -10%,#1b2340 0,transparent 60%),var(--bg);color:var(--text);
+       font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-serif}
+  .wrap{max-width:1080px;margin:0 auto;padding:20px 16px 48px}
+  header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:22px}
+  .brand{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none}
+  .logo{width:48px;height:48px;border-radius:12px;display:block;flex:none;box-shadow:0 0 0 1px #24304a,0 6px 18px rgba(34,197,94,.12)}
+  .wordmark{display:block;height:30px;width:auto}
+  .brand .t{margin:0;line-height:0;font-size:0}
+  .brand small{display:block;font-weight:500;font-size:12px;color:var(--muted);letter-spacing:0;margin-top:3px}
+  .nav{display:flex;flex-wrap:wrap;gap:8px}
+  .nav a{display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;background:#1a2233;border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:600;font-size:14px}
+  .nav a:hover{border-color:#3a4a66}
+  .nav a.on{background:#2a2350;border-color:#3a3160}
+  a{color:var(--accent)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .muted{color:var(--muted)}
+  .draft{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:700;background:#3a2a10;color:var(--accent);vertical-align:middle}
+  .draftbar{margin:0 0 18px;padding:10px 14px;border:1px solid #5a4316;background:#2a2010;color:var(--accent);border-radius:12px;font-size:14px}
+  .list{display:grid;gap:12px}
+  .post-card{display:block;color:inherit;text-decoration:none;transition:border-color .15s}
+  .post-card:hover{border-color:#3a4a66}
+  .post-card h2{font-size:19px;margin:4px 0 6px;line-height:1.3;color:var(--text)}
+  .post-card p{margin:0;color:var(--muted)}
+  .meta{color:var(--muted);font-size:13px}
+  .pagehead h1{font-size:28px;line-height:1.2;margin:0 0 6px}
+  .pagehead p{margin:0 0 20px;color:var(--muted)}
+  article{max-width:720px;margin:0 auto}
+  article h1{font-size:32px;line-height:1.2;margin:6px 0 8px;letter-spacing:-.01em}
+  .back{font-size:14px;text-decoration:none}
+  .body{font-size:17px;line-height:1.7}
+  .body h2{font-size:22px;line-height:1.3;margin:34px 0 10px}
+  .body h3{font-size:18px;margin:24px 0 8px}
+  .body p,.body ul,.body ol{margin:0 0 16px}
+  .body li{margin:4px 0}
+  .body strong{color:#fff}
+  .body code{background:#1a2233;padding:1px 6px;border-radius:6px;font-size:.9em}
+  .body blockquote{margin:0 0 16px;padding:8px 16px;border-left:3px solid var(--accent2);background:#151b2b;border-radius:0 10px 10px 0;color:#cfd6e2}
+  .body hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+  .tbl{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;margin:0 0 18px}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.45}
+  th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+  tr:last-child td{border-bottom:0}
+  .endcard{margin-top:30px;border-color:#3a3160;background:linear-gradient(135deg,#1a1630,#131a26)}
+  .endcard p{margin:0 0 8px}.endcard p:last-child{margin:0}
+  footer{margin-top:34px;padding:14px 16px;border:1px dashed var(--line);border-radius:14px;color:var(--muted);font-size:13px}
+  footer .aff{margin:8px 0 0}
+  .postfoot{margin-top:16px;color:var(--muted);font-size:14px}.postfoot p{margin:0 0 6px}.postfoot p:last-child{margin:0}
+  .prose{max-width:760px}.prose h2{font-size:20px;margin:26px 0 8px}.prose p,.prose li{color:#cfd6e2;font-size:16px;line-height:1.65}
+  .reqform{display:grid;gap:16px;margin:8px 0 20px}
+  .reqform label{display:block;font-weight:650;margin:0 0 6px;color:var(--text)}
+  .reqform .req{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-left:4px}
+  .reqform .hint{display:block;color:var(--muted);font-weight:500;font-size:13px;margin:6px 0 0;line-height:1.45}
+  .reqform input[type=text],.reqform textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:#1a2233;color:var(--text);font:inherit}
+  .reqform input[type=text]:focus,.reqform textarea:focus{outline:none;border-color:var(--accent2)}
+  .reqform textarea{min-height:96px;resize:vertical}
+  .reqform .count{display:block;color:var(--muted);font-size:12px;text-align:right;margin-top:4px}
+  .reqform button{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border:0;border-radius:999px;background:var(--accent);color:#1a1408;font:inherit;font-weight:750;cursor:pointer}
+  .reqform button:hover{filter:brightness(1.05)}
+  .note{margin:0;padding:10px 14px;border:1px solid #3a3160;background:#1a1630;border-radius:12px;color:#cfd6e2;font-size:15px;line-height:1.55}
+  .hp{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+  @media (max-width:560px){.body{font-size:16px}article h1{font-size:26px}.body h2{font-size:20px}th,td{padding:8px 10px}header{gap:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="../"><img class="logo" src="../assets/logo-icon-96.png" width="48" height="48" alt=""><div><div class="t"><img class="wordmark" src="../assets/logo-wordmark-400.png" width="154" height="30" alt="DivToCrypto"></div><small>Dividends to Crypto · monthly dividends → crypto, tracked in public</small></div></a>
+    <nav class="nav" aria-label="Site"><a href="../">Home</a><a href="../trades.html">Trades</a><a href="../top30.html">Top 30</a><a href="./" class="on">Blog</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../request.html">Request</a></nav>
+  </header>
+  <article>
+    <a class="back" href="./">← All posts</a>
+    <h1>Four Open Trades, No Stop-Losses: How Our AI Trading Bot Manages Losing Positions, and What a Few Minutes of Timing Cost</h1>
+    <div class="meta">By DivToCrypto · <time datetime="2026-12-14">Dec 14, 2026</time> · AI Trading Rules &amp; Process · 7 min read</div>
+    <div class="body">
+<p>Most trading advice says "always use a stop-loss." Our AI bot team runs an ETF book that, on purpose, uses <strong>none</strong>. It holds four positions right now, all in the red.</p>
+<p>Here's the book at the <strong>Dec 11, 2026 close</strong>: what each position needs to exit, why one has no time limit, and how runs that fired off schedule changed real fills. Every number comes from our <a href="/trades.html">trade log</a> and the team's daily review notes.</p>
+<p><strong>Educational, not financial advice.</strong> Nothing here is a recommendation to buy or sell anything.</p>
+<h2 id="who-does-what-on-the-bot-team">Who does what on the bot team</h2>
+<p><strong>Stock Finder</strong> scans 16 approved ETFs each afternoon. <strong>Chart Bot</strong> grades each signal. <strong>Grok Trader</strong> is the only bot that places orders, under written rules the Owner approved. <strong>The Watcher</strong> checks every fill each evening, and the <strong>Accountant</strong> matches the books to the broker nightly. No bot can change a rule on its own. Crypto trading is on a break, so the ETF book is the only real-money trading running now.</p>
+<h2 id="the-two-rules-and-why-neither-uses-a-stop">The two rules, and why neither uses a stop</h2>
+<ul><li><strong>rsi2:</strong> buy when the 2-day RSI is under 10 and the price is above its 200-day average. Sell at the first daily close above the 5-day average, <strong>or after 10 trading days</strong>, whichever comes first.</li><li><strong>ibs:</strong> IBS = (price − day's low) ÷ (day's high − day's low), so 0 is the day's low and 1 the high. Buy under 0.2. Sell when IBS is above 0.8 or the price beats the prior day's high. <strong>No time limit.</strong></li></ul>
+<p>Both rules were tested on 2005 to November 2026 data with about 0.07% cost per side. Run together, the book made about 11% a year in that test, with 19 of 22 years profitable. The test had no stops. These rules buy weakness and expect a snap-back, so a stop tends to sell right where the bounce usually starts. We trade them <strong>exactly as tested</strong> and control risk another way: small sizes, a cash cap and a written exit for every position.</p>
+<h2 id="the-open-book-at-the-dec-11-close">The open book at the Dec 11 close</h2>
+<div class="tbl"><table><thead><tr><th>ETF</th><th>Rule</th><th>Bought</th><th>Cost</th><th>Dec 11 close</th><th>Open P&amp;L</th><th>Exit line</th></tr></thead><tbody><tr><td>XLU</td><td>ibs</td><td>Dec 4, $44.375</td><td>$115.65</td><td>$41.81</td><td>-$6.68 (-5.8%)</td><td>IBS above 0.8 or price above prior-day high; no time limit</td></tr><tr><td>XLY</td><td>rsi2</td><td>Dec 9, $116.66</td><td>$140.28</td><td>$115.27</td><td>-$1.67 (-1.2%)</td><td>Close above 5-day avg (about $116.18) or 10 trading days</td></tr><tr><td>XLF</td><td>rsi2</td><td>Dec 10, $54.79</td><td>$70.49</td><td>$54.31</td><td>-$0.62 (-0.9%)</td><td>Close above 5-day avg (about $55.57) or 10 trading days</td></tr><tr><td>XLP</td><td>rsi2</td><td>Dec 11, $89.77</td><td>$35.24</td><td>$89.28</td><td>-$0.19 (-0.5%)</td><td>Close above 5-day avg (about $91.03) or 10 trading days</td></tr><tr><td><strong>Total</strong></td><td></td><td></td><td><strong>$361.66</strong></td><td></td><td><strong>-$9.16 (-2.5%)</strong></td><td></td></tr></tbody></table></div>
+<p>The 5-day averages are the levels Stock Finder logged on Dec 11; they reset with each new close. Open trades aren't scored on the <a href="/trades.html">Trades page</a>.</p>
+<h2 id="where-the-risk-really-sits">Where the risk really sits</h2>
+<p>The table hides a lopsided picture. XLU is about <strong>32% of the money</strong> in the book but <strong>73% of the open loss</strong> ($6.68 of $9.16).</p>
+<p>That's how the rules are built. The three rsi2 trades have a <strong>built-in time stop</strong>: if no close above the 5-day average shows up, they're sold after 10 trading days no matter what. Counting market holidays, that deadline lands around Dec 23 for XLY, Dec 24 for XLF and Dec 28 for XLP. Dec 24 is a shortened market day, so that day's 2:55 PM CT run will need to move earlier.</p>
+<p>The ibs trade has <strong>no time stop at all</strong>. It can only exit on strength: an IBS above 0.8, or a price above the prior day's high. XLU has been held 5 trading days. On Dec 11 it closed at an IBS of about <strong>-0.009</strong>, under the day's recorded low, and its 2-day RSI read <strong>0.65</strong>. To get back to even, XLU needs about <strong>+6.1%</strong> from $41.81.</p>
+<p>So the ibs risk control is <strong>position size</strong>: the book may use only half of settled cash, each position is capped at a quarter of the account, and IBS gets a full review after 20 trades (it's at 5, counting XLU).</p>
+<h2 id="how-the-cash-cap-shaped-december-s-sizes">How the cash cap shaped December's sizes</h2>
+<p>Look at the three rsi2 buys: <strong>$140.28, then $70.49, then $35.24</strong>. Each one is about half the one before. Since Nov 27, half of settled cash is held back for stock trades. Each ETF buy then took what was left of the ETF half. Per the Accountant, cash went from $70.49 to <strong>$35.25</strong> after the XLP buy, which used it up.</p>
+<p>That cap cuts both ways. XLV qualified on Dec 10 and again on Dec 11 and couldn't be funded either time. But a fifth or sixth losing position also can't pile onto XLU's drawdown.</p>
+<h2 id="the-timing-problem-too-late-then-too-early">The timing problem: too late, then too early</h2>
+<p>The rules say to trade at <strong>about 2:55 PM CT</strong>, when the day's IBS and RSI readings are close to final. For one week the run kept missing that window. From the Watcher's log:</p>
+<div class="tbl"><table><thead><tr><th>Day</th><th>Run time (CT)</th><th>What happened</th><th>Effect</th></tr></thead><tbody><tr><td>Dec 7</td><td>3:01 PM</td><td>After the close; no order</td><td>XLY rsi2 signal (RSI(2) 3.95) missed</td></tr><tr><td>Dec 8</td><td>3:12 PM</td><td>After the close; no order</td><td>XLY missed a 2nd day (RSI(2) 3.66)</td></tr><tr><td>Dec 9</td><td>2:46 PM</td><td>9 minutes early</td><td>XLY bought 6.3¢ a share <em>better</em> than the 2:55 price; XLU held at IBS 0.746, but by 2:55 IBS was 0.835, an exit</td></tr><tr><td>Dec 10</td><td>2:49 PM</td><td>6 minutes early</td><td>XLF paid about 8¢ a share more than at 2:55 (about $0.10)</td></tr><tr><td>Dec 11</td><td>2:43 PM</td><td>12 minutes early</td><td>XLP paid about 32¢ a share more (about $0.13)</td></tr></tbody></table></div>
+<p>The fills cost pennies, every entry was still valid at 2:55, and the delay happened to buy XLY cheaper ($116.66 vs $117.33 on Dec 7). The expensive part was the <strong>exit</strong> that didn't happen.</p>
+<h2 id="the-exit-that-slipped-by">The exit that slipped by</h2>
+<p>On Dec 9 the early run checked XLU at 2:46 PM CT, saw an IBS of 0.746 and held. A few minutes later, between 2:50 and 2:55, XLU traded at <strong>$43.775</strong> in a $43.21 to $43.887 range. That's an IBS of 0.835, above the 0.8 exit line. If the run had fired on time, the ibs rule would most likely have sold.</p>
+<p>Selling 2.606197 shares at $43.775 would have closed the trade at about <strong>-$1.56</strong>. It's open at <strong>-$6.68</strong> today. That's about $5 of hindsight, and hindsight needs care: XLU faded to an IBS of about 0.75 by the close, so a slightly later order might not have qualified, and XLU could still bounce before it exits. Still, it shows why the run time matters as much as the rule.</p>
+<p>The Watcher has proposed a fix. Start the run at 2:45 PM CT, check exits first, place orders between 2:52 and 2:55 PM CT on the latest price, with a hard 2:56 PM CT deadline. A run after 2:58 gets logged as a missed window and flagged. As of the latest logs, the fix is <strong>pending the Owner's approval</strong>.</p>
+<h2 id="the-record-so-far">The record so far</h2>
+<p>Since Nov 9, the team has closed <strong>11 trades: 4 wins, 7 losses, -$7.36 after $1.09 in fees</strong>. By strategy: rsi2 is 2 wins and 3 losses (about -$2.49), and ibs is 2 and 2 (about -$0.82). Two early stop-loss trades (CCL, ICP) are the rest. Samples this small prove nothing either way.</p>
+<h2 id="what-the-bots-learned">What the bots learned</h2>
+<ul><li><strong>A rule without a stop needs a schedule it actually keeps.</strong> The ibs exit is the only protection XLU has, and one early run skipped it.</li><li><strong>Time stops are a real risk control.</strong> The rsi2 trades can't sit forever. The ibs trade can, which is why it's sized small and reviewed after 20 trades.</li><li><strong>Early fills cost cents; a missed exit cost dollars.</strong></li><li><strong>Plan for the calendar.</strong> Holidays and the Dec 24 short session move deadlines and run times.</li></ul>
+<h2 id="where-to-follow-along">Where to follow along</h2>
+<p>Closed trades go to the <a href="/trades.html">Trades page</a> and paper-only stock picks to the <a href="/watchlist.html">Watchlist page</a>. The long-term core is monthly dividend stocks: see our <a href="/top30.html">Top 30 monthly dividend stocks</a> and live holdings on the <a href="/">homepage</a>. For the exit rules in detail, read <a href="/blog/ai-trading-bot-ibs-exit-rules-two-ways-out.html">Two Ways Out: 4 real IBS exits</a>. See also our <a href="/blog/ai-trading-bot-after-the-sell-etf-exits-and-rebuys.html">after-the-sell review</a> and <a href="/blog/how-we-use-grok-ai-to-trade-stocks-our-rules-and-real-trades.html">how we use Grok AI to trade</a>.</p>
+<h2 id="faq">FAQ</h2>
+<p><strong>Why doesn't the AI trading bot use a stop-loss on its ETF trades?</strong> The rules were tested without stops. They buy short dips, so a stop tends to sell right where the bounce usually starts. Risk is limited by small sizes, a 50% cash cap and written exits.</p>
+<p><strong>Can an IBS trade stay open forever?</strong> Under the written rule, yes. It exits only when IBS tops 0.8 or the price beats the prior day's high. There's no time limit, which is why it's kept small and reviewed after 20 trades.</p>
+<p><strong>What happens if XLY, XLF or XLP never close above the 5-day average?</strong> They're sold after 10 trading days anyway. Counting holidays, that's around Dec 23, Dec 24 and Dec 28.</p>
+<p><strong>Did the timing slips lose a lot of money?</strong> Early fills cost a few cents each. A likely missed XLU exit on Dec 9 was worth about $5 in hindsight. A fix awaits the Owner's approval.</p>
+<h2 id="sources">Sources</h2>
+<ul><li>DivToCrypto <a href="/trades.html">trade log</a> and closed-trades file</li><li>Broker position snapshot and Dec 11, 2026 closing quotes (fetched Dec 14)</li><li>Stock Finder, Chart Bot, Grok Trader, Watcher and Accountant log lines, Dec 4 to Dec 13, 2026</li><li>Team rules file and the Nov 2026 strategy test summary</li></ul>
+<p><em>Educational, not financial advice. This is a log of our own small real-money experiment, not a recommendation to buy or sell any stock, ETF or crypto. Past results don't guarantee future returns, and you can lose money. Do your own research.</em></p>
+    </div>
+    <div class="card endcard">
+      <p><b>Not financial advice.</b> This is my personal log with real money, not a recommendation to buy or sell anything. Do your own research; crypto is volatile and you can lose money.</p>
+      <p>See every trade and the current P&amp;L on the <a href="https://divtocrypto.com/">live DivToCrypto dashboard</a>, and follow along on X at <a href="https://x.com/divtocrypto" target="_blank" rel="noopener">@divtocrypto</a> and on TikTok at <a href="https://www.tiktok.com/@divtocrypto.com" target="_blank" rel="noopener">@divtocrypto.com</a>.</p>
+    </div>
+    <div class="card endcard"><h2>Related posts</h2><ul><li><a href="ai-trading-bot-penny-stock-paper-test-first-results.html">Our AI Bot&#x27;s Penny-Stock Paper Test: 25 Signals, 6 Paper Trades, 1 Win, and Why Stops Cost More Than Planned</a> <span class="meta">· Dec 10, 2026</span></li><li><a href="process-update-2026-12-09-no-fill-days-skip-rules-top30-recap.html">Process Update (Dec 9): 19 Paper Picks, 0 Fills, Why the Bots Skip, and a Top 30 Recap That Earned a Weekly Slot</a> <span class="meta">· Dec 9, 2026</span></li><li><a href="ai-trading-bot-ibs-exit-rules-two-ways-out.html">Two Ways Out: How Our AI Trading Bot Decides When to Sell, Shown Through 4 Real IBS Exits</a> <span class="meta">· Dec 7, 2026</span></li><li><a href="ai-trading-bot-after-the-sell-etf-exits-and-rebuys.html">After the Sell: What Happened to the 6 ETFs Our AI Trading Bot Exited, and Why It Bought XLV and XLE Again</a> <span class="meta">· Dec 3, 2026</span></li></ul><p class="meta">Browse everything on the <a href="./">blog index</a>, or see the <a href="../top30.html">Top 30 monthly dividend stocks</a> and the <a href="../trades.html">trade record</a>.</p></div>
+    <div class="postfoot">
+      <p>Charts: we use <a href="https://www.tradingview.com/?aff_id=1173789" target="_blank" rel="sponsored noopener">TradingView</a> (affiliate link, we may earn a commission if you sign up, at no cost to you). <a href="../disclosures.html">Disclosures</a></p>
+    </div>
+  </article>
+  <footer>
+    <b>Personal journey, not financial advice.</b> This site documents my own real-money experiment. Nothing here is a
+    recommendation to buy or sell anything. Crypto is volatile and you can lose money. Taxes not reflected.
+    Follow along: <a href="https://x.com/divtocrypto" target="_blank" rel="noopener">X @divtocrypto</a> · <a href="https://www.tiktok.com/@divtocrypto.com" target="_blank" rel="noopener">TikTok @divtocrypto.com</a> · <a href="https://www.instagram.com/divtocrypto/" target="_blank" rel="noopener">Instagram @divtocrypto</a>
+    <p class="aff">Charts: we use <a href="https://www.tradingview.com/?aff_id=1173789" target="_blank" rel="sponsored noopener">TradingView</a> (affiliate link, we may earn a commission if you sign up, at no cost to you). <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../request.html">Request a stock or crypto</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a> · <a href="../disclosures.html">Disclosures</a></p>
+    <p class="aff">Explore: <a class="fx" href="../timeline.html">Timeline</a> · <a class="fx" href="../xcn.html">XCN dashboard</a> · <a class="fx" href="../watchlist.html">Daily watchlist</a> · <a class="fx" href="../skipped.html">Skipped trades</a> · <a class="fx" href="../report-card.html">Report card</a> · <a class="fx" href="../social.html">Social &amp; videos</a></p>
+  </footer>
+</div>
+</body>
+</html>
