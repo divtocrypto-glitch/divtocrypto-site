@@ -1,56 +1,56 @@
 {
   "brand": "Dividends to Crypto",
   "youtube_url": "https://www.youtube.com/@divtocrypto",
-  "updated": "Dec 14, 2026 3:49 PM CT",
-  "prices_as_of": "Dec 14, 2026 3:49 PM CT",
+  "updated": "Dec 15, 2026 7:20 AM CT",
+  "prices_as_of": "Dec 15, 2026 7:25 AM CT",
   "summary": {
     "total_invested": 746.82,
     "gross_buys": 1691.33,
     "sell_proceeds": 944.51,
     "open_cost_basis": 736.0,
-    "current_value": 633.01,
-    "unrealized_pl": -102.99,
-    "unrealized_pct": -13.99,
+    "current_value": 626.46,
+    "unrealized_pl": -109.54,
+    "unrealized_pct": -14.88,
     "realized_pl": -10.82,
     "realized_pct": -1.13,
     "dividends": 0.0,
     "dividends_reinvested": 0.0,
-    "total_pl": -113.81,
-    "total_pct": -15.24,
+    "total_pl": -120.36,
+    "total_pct": -16.12,
     "trade_count": 35
   },
   "public_portfolio": {
-    "total": 715.23,
+    "total": 708.73,
     "components": [
       {
         "key": "robinhood_crypto",
         "label": "Robinhood crypto (XCN)",
-        "value": 280.51
+        "value": 273.8
       },
       {
         "key": "xlf",
         "label": "XLF",
-        "value": 69.87
+        "value": 69.04
       },
       {
         "key": "xlp",
         "label": "XLP",
-        "value": 35.05
+        "value": 34.96
       },
       {
         "key": "xlu",
         "label": "XLU",
-        "value": 108.97
+        "value": 109.85
       },
       {
         "key": "xly",
         "label": "XLY",
-        "value": 138.61
+        "value": 138.8
       },
       {
         "key": "monthly_dividends",
         "label": "AGNC (dividend holdings)",
-        "value": 46.22
+        "value": 46.28
       },
       {
         "key": "robinhood_cash",
@@ -66,7 +66,7 @@
       }
     ],
     "note": "Some holdings are kept private and are not included in this total.",
-    "as_of": "Dec 14, 2026 3:49 PM CT"
+    "as_of": "Dec 15, 2026 7:25 AM CT"
   },
   "holdings": [
     {
@@ -97,7 +97,7 @@
       "symbol": "ICP",
       "asset_type": "crypto",
       "quantity": 0.0,
-      "price": 1.44205,
+      "price": 1.40455,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": -0.0,
@@ -109,7 +109,7 @@
       "symbol": "SPY",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 705.29,
+      "price": 697.43,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -121,10 +121,10 @@
       "symbol": "XCN",
       "asset_type": "crypto",
       "quantity": 108695.0,
-      "price": 0.002580745,
+      "price": 0.00251902,
       "cost_basis": 374.34,
-      "market_value": 280.51,
-      "unrealized_pl": -93.83,
+      "market_value": 273.8,
+      "unrealized_pl": -100.54,
       "realized_pl": 0.0,
       "platform": "Robinhood",
       "avg_cost": 0.003443948663691982
@@ -133,7 +133,7 @@
       "symbol": "XLB",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 49.86,
+      "price": 49.1,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -145,7 +145,7 @@
       "symbol": "XLE",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 58.82,
+      "price": 58.28,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -157,10 +157,10 @@
       "symbol": "XLF",
       "asset_type": "stock",
       "quantity": 1.286548,
-      "price": 54.31,
+      "price": 53.66,
       "cost_basis": 70.49,
-      "market_value": 69.87,
-      "unrealized_pl": -0.62,
+      "market_value": 69.04,
+      "unrealized_pl": -1.45,
       "realized_pl": -0.52,
       "platform": "Robinhood",
       "avg_cost": 54.79002726676346
@@ -169,10 +169,10 @@
       "symbol": "XLP",
       "asset_type": "stock",
       "quantity": 0.39258,
-      "price": 89.28,
+      "price": 89.05,
       "cost_basis": 35.24,
-      "market_value": 35.05,
-      "unrealized_pl": -0.19,
+      "market_value": 34.96,
+      "unrealized_pl": -0.28,
       "realized_pl": 0.0,
       "platform": "Robinhood",
       "avg_cost": 89.76514341026034
@@ -181,7 +181,7 @@
       "symbol": "XLRE",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 43.57,
+      "price": 43.54,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -193,10 +193,10 @@
       "symbol": "XLU",
       "asset_type": "stock",
       "quantity": 2.606197,
-      "price": 41.81,
+      "price": 42.15,
       "cost_basis": 115.65,
-      "market_value": 108.97,
-      "unrealized_pl": -6.68,
+      "market_value": 109.85,
+      "unrealized_pl": -5.8,
       "realized_pl": 0.0,
       "platform": "Robinhood",
       "avg_cost": 44.3750031175694
@@ -205,7 +205,7 @@
       "symbol": "XLV",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 179.46,
+      "price": 178.4,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -217,10 +217,10 @@
       "symbol": "XLY",
       "asset_type": "stock",
       "quantity": 1.202495,
-      "price": 115.27,
+      "price": 115.43,
       "cost_basis": 140.28,
-      "market_value": 138.61,
-      "unrealized_pl": -1.67,
+      "market_value": 138.8,
+      "unrealized_pl": -1.48,
       "realized_pl": 0.81,
       "platform": "Robinhood",
       "avg_cost": 116.65744971912564
@@ -690,7 +690,7 @@
         "quantity": 0.0,
         "cost_basis": 0.0,
         "avg_cost": null,
-        "price": 0.002580745,
+        "price": 0.00251902,
         "market_value": 0.0,
         "unrealized_pl": 0.0,
         "none_yet": true,
@@ -699,7 +699,7 @@
     }
   },
   "monthly_dividends": {
-    "as_of": "2026-12-14T13:23:00.000Z",
+    "as_of": "2026-12-15T13:25:00.000Z",
     "holdings": [
       {
         "symbol": "AGNC",
@@ -707,7 +707,7 @@
         "status": "held",
         "shares": 5.748514,
         "avg_cost": 8.7,
-        "market_value": 46.22,
+        "market_value": 46.28,
         "yield_pct": 17.91,
         "monthly_dps": 0.12,
         "est_monthly": 0.69,
@@ -720,7 +720,7 @@
     ],
     "pending": [],
     "totals": {
-      "market_value": 46.22,
+      "market_value": 46.28,
       "est_monthly": 0.69,
       "est_annual": 8.28,
       "received": 0
