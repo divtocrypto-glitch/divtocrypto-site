@@ -1,8 +1,8 @@
 {
   "brand": "Dividends to Crypto",
   "youtube_url": "https://www.youtube.com/@divtocrypto",
-  "updated": "Dec 18, 2026 3:45 PM CT",
-  "prices_as_of": "Dec 18, 2026 3:45 PM CT",
+  "updated": "Dec 18, 2026 4:28 PM CT",
+  "prices_as_of": "Dec 18, 2026 4:30 PM CT",
   "summary": {
     "total_invested": 392.46,
     "gross_buys": 1709.24,
@@ -20,7 +20,7 @@
     "trade_count": 41
   },
   "public_portfolio": {
-    "total": 672.39,
+    "total": 707.39,
     "components": [
       {
         "key": "robinhood_crypto",
@@ -35,7 +35,7 @@
       {
         "key": "robinhood_cash",
         "label": "Robinhood cash",
-        "value": 355,
+        "value": 390,
         "rounded": true
       },
       {
@@ -46,7 +46,7 @@
       }
     ],
     "note": "Some holdings are kept private and are not included in this total.",
-    "as_of": "Dec 18, 2026 3:45 PM CT"
+    "as_of": "Dec 18, 2026 4:30 PM CT"
   },
   "holdings": [
     {
@@ -77,7 +77,7 @@
       "symbol": "ICP",
       "asset_type": "crypto",
       "quantity": 0.0,
-      "price": 1.4674,
+      "price": 1.4767,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": -0.0,
