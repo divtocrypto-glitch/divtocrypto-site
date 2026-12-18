@@ -1,36 +1,31 @@
 {
   "brand": "Dividends to Crypto",
   "youtube_url": "https://www.youtube.com/@divtocrypto",
-  "updated": "Dec 18, 2026 10:09 AM CT",
-  "prices_as_of": "Dec 18, 2026 10:09 AM CT",
+  "updated": "Dec 18, 2026 3:45 PM CT",
+  "prices_as_of": "Dec 18, 2026 3:45 PM CT",
   "summary": {
-    "total_invested": 427.46,
+    "total_invested": 392.46,
     "gross_buys": 1709.24,
-    "sell_proceeds": 1281.78,
-    "open_cost_basis": 409.58,
-    "current_value": 306.76,
-    "unrealized_pl": -102.82,
-    "unrealized_pct": -25.1,
-    "realized_pl": -17.88,
-    "realized_pct": -1.38,
+    "sell_proceeds": 1316.78,
+    "open_cost_basis": 374.34,
+    "current_value": 272.21,
+    "unrealized_pl": -102.13,
+    "unrealized_pct": -27.28,
+    "realized_pl": -18.12,
+    "realized_pct": -1.36,
     "dividends": 0.0,
     "dividends_reinvested": 0.0,
-    "total_pl": -120.7,
-    "total_pct": -28.24,
-    "trade_count": 40
+    "total_pl": -120.25,
+    "total_pct": -30.64,
+    "trade_count": 41
   },
   "public_portfolio": {
-    "total": 706.94,
+    "total": 672.39,
     "components": [
       {
         "key": "robinhood_crypto",
         "label": "Robinhood crypto (XCN)",
         "value": 272.21
-      },
-      {
-        "key": "xlp",
-        "label": "XLP",
-        "value": 34.55
       },
       {
         "key": "monthly_dividends",
@@ -51,7 +46,7 @@
       }
     ],
     "note": "Some holdings are kept private and are not included in this total.",
-    "as_of": "Dec 18, 2026 10:09 AM CT"
+    "as_of": "Dec 18, 2026 3:45 PM CT"
   },
   "holdings": [
     {
@@ -82,7 +77,7 @@
       "symbol": "ICP",
       "asset_type": "crypto",
       "quantity": 0.0,
-      "price": 1.4627,
+      "price": 1.4674,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": -0.0,
@@ -153,14 +148,14 @@
     {
       "symbol": "XLP",
       "asset_type": "stock",
-      "quantity": 0.39258,
+      "quantity": 0.0,
       "price": 88.015,
-      "cost_basis": 35.24,
-      "market_value": 34.55,
-      "unrealized_pl": -0.69,
-      "realized_pl": 0.0,
+      "cost_basis": 0.0,
+      "market_value": 0.0,
+      "unrealized_pl": 0.0,
+      "realized_pl": -0.24,
       "platform": "Robinhood",
-      "avg_cost": 89.76514341026034
+      "avg_cost": null
     },
     {
       "symbol": "XLRE",
@@ -212,6 +207,17 @@
     }
   ],
   "trades": [
+    {
+      "date": "2026-12-18",
+      "platform": "Robinhood",
+      "asset_type": "stock",
+      "symbol": "XLP",
+      "side": "sell",
+      "quantity": 0.39258,
+      "price": 89.1645,
+      "total": 35.0,
+      "notes": "Bot trade (rsi2 exit), ~2:50 PM CT."
+    },
     {
       "date": "2026-12-17",
       "platform": "Robinhood",
@@ -707,11 +713,11 @@
     "platforms": {
       "robinhood": {
         "platform": "Robinhood",
-        "trade_count": 38,
+        "trade_count": 39,
         "gross_buys": 1629.74,
-        "sell_proceeds": 1204.42,
-        "net_invested": 425.32,
-        "realized_pl": -15.74
+        "sell_proceeds": 1239.42,
+        "net_invested": 390.32,
+        "realized_pl": -15.98
       },
       "coinbase": {
         "platform": "Coinbase",
@@ -739,7 +745,7 @@
     }
   },
   "monthly_dividends": {
-    "as_of": "2026-12-18T13:23:37.000Z",
+    "as_of": "2026-12-18T21:50:00.000Z",
     "holdings": [
       {
         "symbol": "AGNC",
