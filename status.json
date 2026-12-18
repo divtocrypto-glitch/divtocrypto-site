@@ -1,8 +1,8 @@
 {
   "brand": "Dividends to Crypto",
   "youtube_url": "https://www.youtube.com/@divtocrypto",
-  "updated": "Dec 18, 2026 8:41 AM CT",
-  "prices_as_of": "Dec 18, 2026 8:41 AM CT",
+  "updated": "Dec 18, 2026 10:09 AM CT",
+  "prices_as_of": "Dec 18, 2026 10:09 AM CT",
   "summary": {
     "total_invested": 427.46,
     "gross_buys": 1709.24,
@@ -51,7 +51,7 @@
       }
     ],
     "note": "Some holdings are kept private and are not included in this total.",
-    "as_of": "Dec 18, 2026 8:41 AM CT"
+    "as_of": "Dec 18, 2026 10:09 AM CT"
   },
   "holdings": [
     {
@@ -82,7 +82,7 @@
       "symbol": "ICP",
       "asset_type": "crypto",
       "quantity": 0.0,
-      "price": 1.4559,
+      "price": 1.4627,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": -0.0,
