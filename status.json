@@ -1,41 +1,41 @@
 {
   "brand": "Dividends to Crypto",
   "youtube_url": "https://www.youtube.com/@divtocrypto",
-  "updated": "Dec 23, 2026 3:49 PM CT",
-  "prices_as_of": "Dec 23, 2026 3:49 PM CT",
+  "updated": "Dec 24, 2026 7:18 AM CT",
+  "prices_as_of": "Dec 24, 2026 7:18 AM CT",
   "summary": {
     "total_invested": 497.39,
     "gross_buys": 1993.27,
     "sell_proceeds": 1495.88,
     "open_cost_basis": 480.49,
-    "current_value": 380.4,
-    "unrealized_pl": -100.09,
-    "unrealized_pct": -20.83,
+    "current_value": 380.81,
+    "unrealized_pl": -99.68,
+    "unrealized_pct": -20.75,
     "realized_pl": -16.9,
     "realized_pct": -1.12,
     "dividends": 0.0,
     "dividends_reinvested": 0.0,
-    "total_pl": -116.99,
-    "total_pct": -23.52,
+    "total_pl": -116.58,
+    "total_pct": -23.44,
     "trade_count": 44
   },
   "public_portfolio": {
-    "total": 712.37,
+    "total": 712.43,
     "components": [
       {
         "key": "robinhood_crypto",
         "label": "Robinhood crypto (XCN)",
-        "value": 274.29
+        "value": 273.99
       },
       {
         "key": "xlv",
         "label": "XLV",
-        "value": 106.11
+        "value": 106.82
       },
       {
         "key": "monthly_dividends",
         "label": "AGNC (dividend holdings)",
-        "value": 46.97
+        "value": 46.62
       },
       {
         "key": "robinhood_cash",
@@ -51,14 +51,14 @@
       }
     ],
     "note": "Some holdings are kept private and are not included in this total.",
-    "as_of": "Dec 23, 2026 3:49 PM CT"
+    "as_of": "Dec 24, 2026 7:18 AM CT"
   },
   "holdings": [
     {
       "symbol": "CCL",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 30.545,
+      "price": 30.41,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -70,7 +70,7 @@
       "symbol": "ENA",
       "asset_type": "crypto",
       "quantity": 0.0,
-      "price": 0.12064445,
+      "price": 0.133819225,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -82,7 +82,7 @@
       "symbol": "ICP",
       "asset_type": "crypto",
       "quantity": 0.0,
-      "price": 1.4149,
+      "price": 1.4705,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": -0.0,
@@ -94,7 +94,7 @@
       "symbol": "SPY",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 728.69,
+      "price": 734.46,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -106,10 +106,10 @@
       "symbol": "XCN",
       "asset_type": "crypto",
       "quantity": 108695.0,
-      "price": 0.002523485,
+      "price": 0.00252072,
       "cost_basis": 374.34,
-      "market_value": 274.29,
-      "unrealized_pl": -100.05,
+      "market_value": 273.99,
+      "unrealized_pl": -100.35,
       "realized_pl": 0.0,
       "platform": "Robinhood",
       "avg_cost": 0.003443948663691982
@@ -118,7 +118,7 @@
       "symbol": "XLB",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 48.895,
+      "price": 49.3,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -130,7 +130,7 @@
       "symbol": "XLC",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 116.26,
+      "price": 116.59,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -142,7 +142,7 @@
       "symbol": "XLE",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 61.435,
+      "price": 61.53,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -154,7 +154,7 @@
       "symbol": "XLF",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 55.23,
+      "price": 55.51,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -166,7 +166,7 @@
       "symbol": "XLP",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 87.92,
+      "price": 88.38,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -178,7 +178,7 @@
       "symbol": "XLRE",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 44.235,
+      "price": 44.64,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -190,7 +190,7 @@
       "symbol": "XLU",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 43.11,
+      "price": 43.34,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -202,10 +202,10 @@
       "symbol": "XLV",
       "asset_type": "stock",
       "quantity": 0.594245,
-      "price": 178.56,
+      "price": 179.75,
       "cost_basis": 106.15,
-      "market_value": 106.11,
-      "unrealized_pl": -0.04,
+      "market_value": 106.82,
+      "unrealized_pl": 0.67,
       "realized_pl": -0.21,
       "platform": "Robinhood",
       "avg_cost": 178.63002633593888
@@ -214,7 +214,7 @@
       "symbol": "XLY",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 118.02,
+      "price": 118.43,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -786,7 +786,7 @@
         "quantity": 0.0,
         "cost_basis": 0.0,
         "avg_cost": null,
-        "price": 0.002523485,
+        "price": 0.00252072,
         "market_value": 0.0,
         "unrealized_pl": 0.0,
         "none_yet": true,
@@ -795,7 +795,7 @@
     }
   },
   "monthly_dividends": {
-    "as_of": "2026-12-23T13:18:23.000Z",
+    "as_of": "2026-12-24T13:18:10.000Z",
     "holdings": [
       {
         "symbol": "AGNC",
@@ -803,8 +803,8 @@
         "status": "held",
         "shares": 5.748514,
         "avg_cost": 8.7,
-        "market_value": 46.97,
-        "yield_pct": 17.67,
+        "market_value": 46.62,
+        "yield_pct": 17.6,
         "monthly_dps": 0.12,
         "est_monthly": 0.69,
         "est_annual": 8.28,
@@ -816,7 +816,7 @@
     ],
     "pending": [],
     "totals": {
-      "market_value": 46.97,
+      "market_value": 46.62,
       "est_monthly": 0.69,
       "est_annual": 8.28,
       "received": 0
