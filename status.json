@@ -1,31 +1,31 @@
 {
   "brand": "Dividends to Crypto",
   "youtube_url": "https://www.youtube.com/@divtocrypto",
-  "updated": "Dec 30, 2026 4:37 PM CT",
-  "prices_as_of": "Dec 30, 2026 4:37 PM CT",
+  "updated": "Dec 31, 2026 7:18 AM CT",
+  "prices_as_of": "Dec 31, 2026 7:18 AM CT",
   "summary": {
     "total_invested": 730.29,
     "gross_buys": 2333.92,
     "sell_proceeds": 1603.63,
     "open_cost_basis": 714.99,
-    "current_value": 617.31,
-    "unrealized_pl": -97.68,
-    "unrealized_pct": -13.66,
+    "current_value": 619.58,
+    "unrealized_pl": -95.41,
+    "unrealized_pct": -13.34,
     "realized_pl": -15.3,
     "realized_pct": -0.95,
     "dividends": 0.0,
     "dividends_reinvested": 0.0,
-    "total_pl": -112.98,
-    "total_pct": -15.47,
+    "total_pl": -110.71,
+    "total_pct": -15.16,
     "trade_count": 48
   },
   "public_portfolio": {
-    "total": 715.26,
+    "total": 717.54,
     "components": [
       {
         "key": "robinhood_crypto",
         "label": "Robinhood crypto (XCN)",
-        "value": 281.04
+        "value": 283.32
       },
       {
         "key": "iwm",
@@ -61,7 +61,7 @@
       }
     ],
     "note": "Some holdings are kept private and are not included in this total.",
-    "as_of": "Dec 30, 2026 4:37 PM CT"
+    "as_of": "Dec 31, 2026 7:18 AM CT"
   },
   "holdings": [
     {
@@ -80,7 +80,7 @@
       "symbol": "ENA",
       "asset_type": "crypto",
       "quantity": 0.0,
-      "price": 0.12498405,
+      "price": 0.13099305,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -92,7 +92,7 @@
       "symbol": "ICP",
       "asset_type": "crypto",
       "quantity": 0.0,
-      "price": 1.4226,
+      "price": 1.47,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": -0.0,
@@ -140,10 +140,10 @@
       "symbol": "XCN",
       "asset_type": "crypto",
       "quantity": 108695.0,
-      "price": 0.002585615,
+      "price": 0.002606545,
       "cost_basis": 374.34,
-      "market_value": 281.04,
-      "unrealized_pl": -93.3,
+      "market_value": 283.32,
+      "unrealized_pl": -91.02,
       "realized_pl": 0.0,
       "platform": "Robinhood",
       "avg_cost": 0.003443948663691982
@@ -864,7 +864,7 @@
         "quantity": 0.0,
         "cost_basis": 0.0,
         "avg_cost": null,
-        "price": 0.002585615,
+        "price": 0.002606545,
         "market_value": 0.0,
         "unrealized_pl": 0.0,
         "none_yet": true,
@@ -873,7 +873,7 @@
     }
   },
   "monthly_dividends": {
-    "as_of": "2026-12-30T21:43:40.703017Z",
+    "as_of": "2026-12-31T13:18:29.733Z",
     "holdings": [
       {
         "symbol": "AGNC",
@@ -882,7 +882,7 @@
         "shares": 5.748514,
         "avg_cost": 8.7,
         "market_value": 45.96,
-        "yield_pct": 17.71,
+        "yield_pct": 17.67,
         "monthly_dps": 0.12,
         "est_monthly": 0.69,
         "est_annual": 8.28,
