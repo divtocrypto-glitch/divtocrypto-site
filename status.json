@@ -1,31 +1,31 @@
 {
   "brand": "Dividends to Crypto",
   "youtube_url": "https://www.youtube.com/@divtocrypto",
-  "updated": "Dec 31, 2026 4:37 PM CT",
-  "prices_as_of": "Dec 31, 2026 4:37 PM CT",
+  "updated": "Jan 1, 2027 7:23 AM CT",
+  "prices_as_of": "Jan 1, 2027 7:23 AM CT",
   "summary": {
     "total_invested": 756.46,
     "gross_buys": 2360.09,
     "sell_proceeds": 1603.63,
     "open_cost_basis": 741.16,
-    "current_value": 642.35,
-    "unrealized_pl": -98.81,
-    "unrealized_pct": -13.33,
+    "current_value": 637.09,
+    "unrealized_pl": -104.07,
+    "unrealized_pct": -14.04,
     "realized_pl": -15.3,
     "realized_pct": -0.95,
     "dividends": 0.0,
     "dividends_reinvested": 0.0,
-    "total_pl": -114.11,
-    "total_pct": -15.08,
+    "total_pl": -119.37,
+    "total_pct": -15.78,
     "trade_count": 49
   },
   "public_portfolio": {
-    "total": 713.66,
+    "total": 708.4,
     "components": [
       {
         "key": "robinhood_crypto",
         "label": "Robinhood crypto (XCN)",
-        "value": 283.32
+        "value": 278.06
       },
       {
         "key": "iwm",
@@ -66,14 +66,14 @@
       }
     ],
     "note": "Some holdings are kept private and are not included in this total.",
-    "as_of": "Dec 31, 2026 4:37 PM CT"
+    "as_of": "Jan 1, 2027 7:23 AM CT"
   },
   "holdings": [
     {
       "symbol": "CCL",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 30.22,
+      "price": 29.025,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -85,7 +85,7 @@
       "symbol": "ENA",
       "asset_type": "crypto",
       "quantity": 0.0,
-      "price": 0.13099305,
+      "price": 0.12857145,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -97,7 +97,7 @@
       "symbol": "ICP",
       "asset_type": "crypto",
       "quantity": 0.0,
-      "price": 1.3996,
+      "price": 1.4357,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": -0.0,
@@ -145,10 +145,10 @@
       "symbol": "XCN",
       "asset_type": "crypto",
       "quantity": 108695.0,
-      "price": 0.002606545,
+      "price": 0.002558125,
       "cost_basis": 374.34,
-      "market_value": 283.32,
-      "unrealized_pl": -91.02,
+      "market_value": 278.06,
+      "unrealized_pl": -96.28,
       "realized_pl": 0.0,
       "platform": "Robinhood",
       "avg_cost": 0.003443948663691982
@@ -169,7 +169,7 @@
       "symbol": "XLC",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 114.49,
+      "price": 113.99,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -193,7 +193,7 @@
       "symbol": "XLF",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 55.46,
+      "price": 54.935,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -205,7 +205,7 @@
       "symbol": "XLP",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 88.12,
+      "price": 87.88,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -229,7 +229,7 @@
       "symbol": "XLU",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 43.015,
+      "price": 42.625,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -241,7 +241,7 @@
       "symbol": "XLV",
       "asset_type": "stock",
       "quantity": 0.0,
-      "price": 180.69,
+      "price": 179.68,
       "cost_basis": 0.0,
       "market_value": 0.0,
       "unrealized_pl": 0.0,
@@ -880,7 +880,7 @@
         "quantity": 0.0,
         "cost_basis": 0.0,
         "avg_cost": null,
-        "price": 0.002606545,
+        "price": 0.002558125,
         "market_value": 0.0,
         "unrealized_pl": 0.0,
         "none_yet": true,
@@ -889,7 +889,7 @@
     }
   },
   "monthly_dividends": {
-    "as_of": "2026-12-31T21:45:46.226377Z",
+    "as_of": "2027-01-01T13:23:45.450Z",
     "holdings": [
       {
         "symbol": "AGNC",
@@ -898,14 +898,14 @@
         "shares": 5.748514,
         "avg_cost": 8.7,
         "market_value": 45.3,
-        "yield_pct": 17.67,
+        "yield_pct": 18.0,
         "monthly_dps": 0.12,
         "est_monthly": 0.69,
         "est_annual": 8.28,
         "received": 0,
         "ex_date": "2026-12-31",
         "pay_date": "2027-01-12",
-        "dates_upcoming": true
+        "dates_upcoming": false
       }
     ],
     "pending": [],
